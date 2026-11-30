@@ -7,6 +7,7 @@
 -   HTML: <https://www.opencasestudies.org/ocs-bio-version-control/>
 -   GitHub:
     <https://github.com/opencasestudies/ocs-bio-version-control>
+-   Workshop video: <https://www.youtube.com/watch?v=LlNLK8FIxko>
 
 ### [Disclaimer](https://opencasestudies.github.io/ocs-bio-version-control/)
 
