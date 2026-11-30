@@ -1,7 +1,7 @@
 # **Packages and Setup**
 ***
 
-Before you get started with the analysis for this case study, you will need R, RStudio or Positron or another R IDE, and GitHub Desktop or Git installed. See more information about installation in the [prerequisites section](https://www.opencasestudies.org/ocs-bio-version-control/#prerequisites), or return to [these instructions to install GitHub Desktop](https://www.opencasestudies.org/ocs-bio-version-control/#installing-github-desktop) or [these instructions to install Git](https://www.opencasestudies.org/ocs-bio-version-control/#installing-git).
+Before you get started with the analysis for this case study, you will need R, RStudio or Positron or another R Integrated Development Environment (IDE), and GitHub Desktop or Git installed. See more information about installation in the [prerequisites section](https://www.opencasestudies.org/ocs-bio-version-control/#prerequisites), or return to [these instructions to install GitHub Desktop](https://www.opencasestudies.org/ocs-bio-version-control/#installing-github-desktop) or [these instructions to install Git](https://www.opencasestudies.org/ocs-bio-version-control/#installing-git).
 
 Next, we want to describe the R packages that we'll use in this case study, or that are used in other scripts contained in our repository:
 
@@ -21,6 +21,7 @@ Package    | Use | Where this packages is used
 [readr](https://readr.tidyverse.org) | To read CSV files into R | [Data import](https://www.opencasestudies.org/ocs-bio-version-control/#data-import), [Data wrangling](https://www.opencasestudies.org/ocs-bio-version-control/#data-wrangling), [Data visualization](https://www.opencasestudies.org/ocs-bio-version-control/#data-visualization)
 [ggplot2](https://ggplot2.tidyverse.org) | To visualize data | [Data visualization](https://www.opencasestudies.org/ocs-bio-version-control/#data-visualization)
 [stringr](https://stringr.tidyverse.org) | To manipulate strings | [Data wrangling](https://www.opencasestudies.org/ocs-bio-version-control/#data-wrangling)
+[sessioninfo](https://doi.org/10.32614/CRAN.package.sessioninfo) | To provide information about the current R session, including package versions | [Additional information](https://www.opencasestudies.org/ocs-bio-version-control/#additional-information)
 
 
 The first time we use a function, we will use `::` to indicate which package we are using. Unless we have overlapping function names, this is not necessary, but we will include it here to remind you which packages the functions come from.
