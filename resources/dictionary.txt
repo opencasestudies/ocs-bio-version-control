@@ -114,6 +114,7 @@ Rproj
 RStudio
 SampleID
 Savonen
+sessioninfo
 Shao
 stringr
 subdir
