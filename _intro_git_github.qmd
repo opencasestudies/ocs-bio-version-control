@@ -282,7 +282,7 @@ You may have files in your repository that you don't want to commit, such as lar
 
 <details> <summary> License </summary>
 
-A license is a legal document that states who can use your code. Although it may seem counterintuitive, a license typically makes your code more "open", which means that other people can use it with fewer restrictions. There are two main types of licenses used for most R projects hosted on GitHub: permissive (MIT) and copyleft (GPL). A permissive license means that people can use your code with minimal restrictions. A copyleft license means that any code that incorporates your code must also be open-source. You can read more about licenses for open-source projects [here](https://opensource.guide/legal/), or use [this resource](https://choosealicense.com) to see what license might be most appropriate for your project. 
+A [license]{#license} is a legal document that states who can use your code. Although it may seem counterintuitive, a license typically makes your code more "open", which means that other people can use it with fewer restrictions. There are two main types of licenses used for most R projects hosted on GitHub: permissive (MIT) and copyleft (GPL). A permissive license means that people can use your code with minimal restrictions. A copyleft license means that any code that incorporates your code must also be open-source. You can read more about licenses for open-source projects [here](https://opensource.guide/legal/), or use [this resource](https://choosealicense.com) to see what license might be most appropriate for your project. 
 
 </details>
 
@@ -742,7 +742,7 @@ A few pieces of advice to consider for your commit messages:
 
 - A commit message should be informative. Think of a collaborator (or yourself in a few months) reading the commit message. It should tell the reader why you've made this commit. Did you add a file? Did you fix a bug in the code? Did you remove an outdated data file? Your commit history, when maintained thoughtfully, can provide a record of why you made changes throughout a project. 
 - A commit message should be concise. Avoid adding too many unnecessary details here. The reader can always look at the differences in files for the commit to see exactly what you've done. 
-- In a public repository, the commit message will be visible to anyone and exist as long as the repository does. Make sure that your message is appropriate and you'd be comfortable with colleagues seeing it. 
+- In a public repository, commit messages will be visible to anyone and exist as long as the repository does. Make sure that your messages are appropriate and professional. Your future colleagues or job interviewers may check your commit messages someday!  
 
 ```{r, fig.alt="Examples of good commit messages and bad commit messages", out.width = "100%", echo = FALSE}
 ottrpal::include_slide("https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3f139628ce6_0_174#slide=id.g3f139628ce6_0_174")
@@ -836,7 +836,7 @@ Now, go to GitHub Desktop and do the following:
 - [ ] In the window that pops up, check that the "Name" field says `infant_gut_analysis` and the "Local path" field has the correct path to this folder on your computer. 
 - [ ] Leave the box "Initialize this repository with a README" unchecked (because a README is already included in the set of files). 
 - [ ] Under "Git Ignore", choose "R" (to give us the default `.gitignore` file for a project that uses R).
-- [ ] Under "License", choose "MIT License". 
+- [ ] Under "License", choose "MIT License" (one of the open-source friendly options, though in practice remember to follow our earlier [guidance on licenses](#license)). 
 - [ ] Click the button "Create Repository". 
 
 Great work, you have successfully turned your folder into a local Git repository! Next, we will need to make a remote repository on GitHub. GitHub Desktop makes this easy for us. 
