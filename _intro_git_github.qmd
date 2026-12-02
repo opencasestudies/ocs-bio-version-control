@@ -50,7 +50,7 @@ ottrpal::include_slide("https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR
 
 Note that while reproducibility is an important consideration in the scientific process, a result that is reproducible is not necessarily correct or valid. Research can be reproducibly wrong. However, version control with Git and GitHub promotes transparent code and collaborative work with code review, and therefore provides more opportunities to identify and correct mistakes. 
 
-For additional recommendations about reproducible research practices, you can read [these course notes about reproducible research](https://lcolladotor.github.io/jhustatcomputing/posts/04-reproducible-research/).
+For additional recommendations and resources about reproducible research practices, you can read [these course notes about reproducible research](https://lcolladotor.github.io/jhustatcomputing/posts/04-reproducible-research/).
 
 ::::
 :::
@@ -182,7 +182,9 @@ There are several benefits to pairing your local repositories with remote reposi
 Reproducibility considerations
 ::::
 ::::{.inner_block}
-A scientific paper is more reproducible if the data (or instructions to access the data) and code are publicly available, because other researchers can directly inspect and reproduce the analysis. While some papers have data and code "available upon request", hosting code (and data if appropriate) on GitHub makes it easier to share these files without requiring additional time and effort from the authors to respond to emails. This aligns with the open science movement, which aims to make research, data, and scientific software more transparent and accessible. Keeping project files in a GitHub repository also helps adhere to [FAIR principles](https://www.gofair.foundation/fair-principles), which suggest that digital resources should be findable, accessible, interoperable, and reusable.  
+A scientific paper is more reproducible if the data (or instructions to access the data) and code are publicly available, because other researchers can directly inspect and reproduce the analysis. This is much easier than trying to reconstruct an analysis based on the Methods section of a paper. Additionally, this reduces the reliance on the researcher(s) who initially ran the analysis to remember exactly what they did and why. 
+
+While some papers have data and code "available upon request", hosting code (and data if appropriate) on GitHub makes it easier to share these files without requiring additional time and effort from the authors to respond to emails. This aligns with the open science movement, which aims to make research, data, and scientific software more transparent and accessible. Keeping project files in a GitHub repository also helps adhere to [FAIR principles](https://www.gofair.foundation/fair-principles), which suggest that digital resources should be findable, accessible, interoperable, and reusable.  
 ::::
 :::
 
