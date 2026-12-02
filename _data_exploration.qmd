@@ -26,6 +26,7 @@ Now that you've imported the data, let's take a look at it. We'll use the functi
 
 ::: {.rcode}
 ```{r glimpse_data}
+# view first few observations in data
 glimpse(sample_metadata)
 ```
 :::
