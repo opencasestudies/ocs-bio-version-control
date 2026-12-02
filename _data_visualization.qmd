@@ -227,6 +227,23 @@ clean_metadata |>
 ```
 :::
 
+The pipe operator also has a keyboard shortcut, `Ctrl + Shift + M` on Windows and Linux, and `CMD + Shift + M` on Mac in RStudio. To specify whether you would like the keyboard shortcut to use the `magrittr` pipe `%>%` or the base R pipe `|>`, do the following: 
+
+::: {.tabset}
+#### RStudio
+
+- [ ] Navigate to "Tools" → "Global Options" → "Code" → "Editing".
+- [ ] Toggle "Use native pipe operator" (`|>`) on or off depending on your preferred operator.
+
+#### Positron 
+
+- [ ] Click the settings gear at the bottom left of the Positron window.
+- [ ] Click "Settings".
+- [ ] In the search bar, search "positron.r.pipe".
+- [ ] Use the drop-down bar to select either pipe operator.
+
+:::
+
 </details>
 
 We can see that there is quite the spread of study sizes. Let's also break this down by whether observations are from infants vs mothers. Whether the observation comes from an infant or a mother is contained in the variable `Category`.
