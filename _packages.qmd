@@ -38,8 +38,7 @@ First, you can check if you already have some of these packages installed with t
 ::: {.rcode}
 ```{r, eval = FALSE}
 packages <- c("here", "readxl", "dplyr", "readr", "ggplot2", "stringr")
-data.frame(packages, installed = 
-             packages %in% rownames(installed.packages()))
+data.frame(packages, installed = packages %in% rownames(installed.packages()))
 ```
 :::
 
@@ -57,8 +56,7 @@ To confirm that these packages have successfully installed, you can check the pa
 
 ::: {.rcode}
 ```{r, eval = FALSE}
-data.frame(packages, installed = 
-             packages %in% rownames(installed.packages()))
+data.frame(packages, installed = packages %in% rownames(installed.packages()))
 ```
 :::
 
