@@ -116,7 +116,7 @@ Data are wrangled in the file `02_wrangle_data.R`. You can find out how many row
 </details>
 <details><summary>Answer</summary>
 
-```{r, echo = FALSE, message = FALSE, warning = FALSE}
+```{r load_clean_data, echo = FALSE, message = FALSE, warning = FALSE}
 clean_metadata <- readr::read_csv(here::here(
   "data",
   "wrangled",
@@ -126,7 +126,7 @@ library(dplyr)
 ```
 
 ::: {.rcode}
-```{r}
+```{r check_size}
 nrow(clean_metadata)
 ```
 :::
@@ -151,17 +151,8 @@ Data are wrangled in the file `02_wrangle_data.R`. You can use the functions `ma
 </details>
 <details><summary>Answer</summary>
 
-```{r, echo = FALSE, message = FALSE, warning = FALSE}
-clean_metadata <- readr::read_csv(here::here(
-  "data",
-  "wrangled",
-  "clean_sample_metadata.csv"
-))
-library(dplyr)
-```
-
 ::: {.rcode}
-```{r}
+```{r check_time_range}
 min(clean_metadata$sampling_day, na.rm = TRUE)
 max(clean_metadata$sampling_day, na.rm = TRUE)
 ```

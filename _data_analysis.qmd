@@ -5,7 +5,7 @@ Now, we're going to put our evidence together to draw some conclusions about the
 
 First, recall the plots that we made.
 
-```{r, echo = FALSE, warning = FALSE, message = FALSE}
+```{r prep_data, echo = FALSE, warning = FALSE, message = FALSE}
 library(readr)
 library(here)
 library(dplyr)
@@ -29,7 +29,7 @@ study_order <- sample_counts %>%
 
 #### Sample size plot
 
-```{r, echo = FALSE, warning = FALSE, message = FALSE}
+```{r sample_size_plot_analysis, echo = FALSE, warning = FALSE, message = FALSE}
 sample_counts %>%
      mutate(Study = factor(Study, levels = study_order)) %>%
      ggplot(aes(x = Study, y = total, fill = Category)) +
@@ -46,7 +46,7 @@ sample_counts %>%
 
 #### Sampling time plot option 1
 
-```{r, echo = FALSE, warning = FALSE, message = FALSE, fig.width = 7, fig.height = 10}
+```{r sampling_time_plot1_analysis, echo = FALSE, warning = FALSE, message = FALSE, fig.width = 7, fig.height = 10}
 sampling_day_df <- clean_metadata %>% filter(!is.na(sampling_day))
 sampling_day_df %>%
      mutate(Study = factor(Study, levels = study_order)) %>%
@@ -65,7 +65,7 @@ sampling_day_df %>%
 
 #### Sampling time plot option 2
 
-```{r, echo = FALSE, warning = FALSE, message = FALSE, fig.width = 7, fig.height = 10}
+```{r sampling_time_plot2_analysis, echo = FALSE, warning = FALSE, message = FALSE, fig.width = 7, fig.height = 10}
 sampling_day_df <- clean_metadata %>% filter(!is.na(sampling_day))
 sampling_day_df %>%
      mutate(Study = reorder(Study, sampling_day, FUN = max)) %>%
@@ -87,7 +87,7 @@ sampling_day_df %>%
 Additionally, we can make a summary table for a concise view of some study design features of these studies.
 
 ::: {.rcode}
-```{r}
+```{r summary_table}
 clean_metadata %>%
   # group data by study and category
   group_by(Study, Category) %>%

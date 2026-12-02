@@ -18,7 +18,7 @@ First, we will make sure that we are on the correct branch. We want to use a dev
   - If it says `main`, then you can click the drop-down button next to "Current Branch" and select `study_comparison`.
     - If `study_comparison` does not appear, you can click the "New Branch" button to create it. 
 
-```{r, fig.alt="Image of GitHub Desktop, showing how to switch between branches", out.width = "100%", echo = FALSE, fig.align = "center"}
+```{r branch_switch_slide, fig.alt="Image of GitHub Desktop, showing how to switch between branches", out.width = "100%", echo = FALSE, fig.align = "center"}
 ottrpal::include_slide(
   "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f94a4bdf40_0_170#slide=id.g3f94a4bdf40_0_170"
 )
@@ -80,7 +80,7 @@ Coding is challenging, and the coding portions of this case study shouldn't dist
 
 In your quarto document, you should start by making a code chunk to load the required packages. A code chunk looks like the following:
 
-```{r, fig.alt="Example R code chunk in .qmd document", out.width = "100%", echo = FALSE, fig.align = "center"}
+```{r code_chunk_slide, fig.alt="Example R code chunk in .qmd document", out.width = "100%", echo = FALSE, fig.align = "center"}
 ottrpal::include_slide(
   "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.h60886f95c2238bb5_0_0#slide=id.h60886f95c2238bb5_0_0"
 )
@@ -111,7 +111,7 @@ You can also add a code chunk in Positron by clicking the icon that shows an arr
 - [ ] **Include this code in your .qmd file**, to load the packages that we'll need. 
 
 ::: {.rcode}
-```{r, message = FALSE, warning = FALSE}
+```{r load_libraries_viz, message = FALSE, warning = FALSE}
 library(readr)
 library(here)
 library(dplyr)
@@ -130,7 +130,7 @@ We want to load data from the file `clean_sample_metadata.csv` contained within 
 
 - [ ] **Include this code in your .qmd file** to load the data.
 
-```{r, echo = FALSE, message = FALSE}
+```{r load_clean_data_viz, echo = FALSE, message = FALSE}
 clean_metadata <- readr::read_csv(here::here(
   "data",
   "wrangled",
@@ -139,7 +139,7 @@ clean_metadata <- readr::read_csv(here::here(
 ```
 
 ::: {.rcode}
-```{r, eval = FALSE}
+```{r load_clean_data_viz_learner, eval = FALSE}
 clean_metadata <- readr::read_csv(here::here(
   "processed_data",
   "clean_sample_metadata.csv"
@@ -186,7 +186,7 @@ Now that we've started tracking our work with Git, let's start by considering th
 Use the `dplyr` functions `group_by()` and `count()` to view the number of observations per study.
 
 ::: {.rcode}
-```{r}
+```{r sample_sizes}
 clean_metadata %>%
   dplyr::group_by(Study) %>%
   dplyr::count(name = "total")
@@ -198,14 +198,14 @@ clean_metadata %>%
 The pipe operator `%>%` chains R commands together. It takes the preceding object and inputs it as the first argument to the function that follows it. It often is used to make code more readable and to avoid using intermediate objects or nested functions. The code above is equivalent to both of these expressions:
 
 ::: {.rcode}
-```{r}
+```{r sample_sizes_two_lines}
 grouped_data <- group_by(clean_metadata, Study)
 count(grouped_data, name = "total")
 ```
 :::
 
 ::: {.rcode}
-```{r}
+```{r sample_sizes_nested}
 count(group_by(clean_metadata, Study))
 ```
 :::
@@ -213,7 +213,7 @@ count(group_by(clean_metadata, Study))
 The pipe operator that we use, `%>%`, is part of the `magrittr` and `dplyr` R packages. There is also a pipe operator in base R, `|>`. In most cases, these two pipe operators will work equivalently.
 
 ::: {.rcode}
-```{r}
+```{r sample_sizes_alt_pipe}
 clean_metadata |>
   group_by(Study) |>
   count(name = "total")
@@ -235,7 +235,7 @@ Coding opportunity
 
 The output data frame should look like this:
 
-```{r, echo = FALSE}
+```{r sample_counts, echo = FALSE}
 sample_counts <- clean_metadata %>%
   group_by(Study, Category) %>%
   count(name = "total")
@@ -245,7 +245,7 @@ sample_counts
 <details>
 <summary>View code:</summary>
 ::::: {.rcode}
-```{r, eval = FALSE}
+```{r sample_counts_show, eval = FALSE}
 # create the sample_counts data frame
 sample_counts <- clean_metadata %>%
   group_by(Study, Category) %>%
@@ -263,7 +263,7 @@ Now that we've looked at this data in a table format, let's make a plot so that 
 - [ ] **Include this code in your .qmd document** to make a bar plot.
 
 ::: {.rcode}
-```{r}
+```{r plot_sample_size}
 sample_counts %>%
   ggplot2::ggplot(ggplot2::aes(x = Study, y = total, fill = Category)) +
   ggplot2::geom_col(position = ggplot2::position_dodge())
@@ -287,7 +287,7 @@ While this plot looks good, it would be visually easier to compare if the studie
 - [ ] **Include this code in your .qmd document** to make a new vector for the desired study order.
 
 ::: {.rcode}
-```{r}
+```{r study_order}
 study_order <- sample_counts %>%
   group_by(Study) %>%
   dplyr::summarise(total_both = sum(total)) %>%
@@ -302,7 +302,7 @@ We can now order the bar plot by increasing sample size.
 - [ ] **Include this code in your .qmd document** to make the bar plot with increasing bar heights.
 
 ::: {.rcode}
-```{r}
+```{r plot_sample_size_ordered}
 sample_counts %>%
   mutate(Study = factor(Study, levels = study_order)) %>%
   ggplot(aes(x = Study, y = total, fill = Category)) +
@@ -315,7 +315,7 @@ Finally, we can update the colors of the plot and add labels. We will use the fu
 - [ ] **Include this code in your .qmd document** to refine your bar plot.
  
 ::: {.rcode}
-```{r}
+```{r plot_sample_size_styled}
 sample_counts %>%
      mutate(Study = factor(Study, levels = study_order)) %>%
      ggplot(aes(x = Study, y = total, fill = Category)) +
@@ -336,8 +336,11 @@ We will now use `ggsave()` to save this plot in the figures folder.
 - [ ] **Include this code in your .qmd document** to save this bar plot with the file name `study_sizes_by_category.png` within the `figures` folder.
 
 ::: {.rcode}
-```{r, eval = FALSE}
-ggplot2::ggsave("figures/study_sizes_by_category.png", height = 6, width = 9)
+```{r save_sample_size_plot, eval = FALSE}
+ggplot2::ggsave(here(
+  "figures", 
+  "study_sizes_by_category.png"
+), height = 6, width = 9)
 ```
 :::
 
@@ -380,7 +383,7 @@ Next we will consider the second question: how do these studies compare in terms
 First, we will check if any of our observations have missing sampling day information. 
 
 :::: {.rcode}
-```{r}
+```{r missing_sampling_day}
 clean_metadata %>%
   # only keep rows that have NA values for sampling_day
   filter(is.na(sampling_day)) %>%
@@ -392,7 +395,7 @@ clean_metadata %>%
 Here we can see that there are six observations from the Backhed study and one observation from the Shao study for which `sampling_day` is missing. Let's create a new data frame that removes these observations. 
 
 :::: {.rcode}
-```{r}
+```{r clean_sampling_day}
 sampling_day_df <- clean_metadata %>%
   # remove rows that have NA values for sampling_day
   filter(!is.na(sampling_day))
@@ -410,7 +413,7 @@ Now, we will make a histogram of sampling day, where we separate the data by `Ca
 In this histogram, we will order the studies in the same order that we used in the bar plot earlier (from smallest to largest sample size) and set `scale = "free_y"` in `facet_wrap()` so that each of the y-axes of the panels is different. The different y-axes in this plot make it easy for us to compare sampling day across studies, because we can easily see when samples were taken in each study. 
 
 :::: {.rcode}
-```{r, fig.width = 7, fig.height = 10}
+```{r sampling_time_plot1, fig.width = 7, fig.height = 10}
 sampling_day_df %>%
      mutate(Study = factor(Study, levels = study_order)) %>%
      ggplot(aes(x = sampling_day, fill = Category, group = Category)) +
@@ -432,8 +435,11 @@ We will save this plot in the figures folder.
 - [ ] **Include this code in your .qmd document** to save this plot with the file name `sampling_timepoints_option1.png` within the `figures` folder.
 
 :::: {.rcode}
-```{r, eval = FALSE}
-ggsave("figures/sampling_timepoints_option1.png", height = 6, width = 9)
+```{r save_sample_time_plot1, eval = FALSE}
+ggsave(here(
+  "figures", 
+  "sampling_timepoints_option1.png"
+), height = 6, width = 9)
 ```
 ::::
 
@@ -442,7 +448,7 @@ ggsave("figures/sampling_timepoints_option1.png", height = 6, width = 9)
 In this histogram, we will set `scale = "fixed"` in `facet_wrap()` so that the y-axes of the panels all share the same scale. We will order the study panels by the last sampling day. The shared y-axis in this plot lets us visually compare the studies both by sample size and by sampling day. However, for studies with smaller sample sizes it is harder to see the bars and determine when samples were taken. The ordering of the study facets helps us compare the range of sampling time points between studies.
 
 :::: {.rcode}
-```{r, fig.width = 7, fig.height = 10}
+```{r sample_time_plot2, fig.width = 7, fig.height = 10}
 sampling_day_df %>%
      mutate(Study = reorder(Study, sampling_day, FUN = max)) %>%
      ggplot(aes(x = sampling_day, fill = Category, group = Category)) +
@@ -464,8 +470,11 @@ We will save this plot in the figures folder.
 - [ ] **Include this code in your .qmd document** to save this plot with the file name `sampling_timepoints_option2.png` within the `figures` folder.
 
 :::: {.rcode}
-```{r, eval = FALSE}
-ggsave("figures/sampling_timepoints_option2.png", height = 6, width = 9)
+```{r save_sample_time_plot2, eval = FALSE}
+ggsave(here(
+  "figures", 
+  "sampling_timepoints_option2.png"
+), height = 6, width = 9)
 ```
 ::::
 
@@ -476,7 +485,7 @@ ggsave("figures/sampling_timepoints_option2.png", height = 6, width = 9)
 We could also compare sampling time points between studies using boxplots. These boxplots let us visualize the distribution of sampling time points for each study, emphasizing the range and middle 50% of the sampling times for each study. Note the differences in y-axis scales. The number of points in each facet represent the number of samples in that study. Read more about boxplots with jittered points in [this data visualization course](https://hutchdatascience.org/DataViz_Considerations/04_graph_info.html#boxplots-with-jitter). 
 
 ::: {.rcode}
-```{r}
+```{r sampling_time_boxplot}
 sampling_day_df %>%
     mutate(Study = factor(Study, levels = study_order)) %>%
     ggplot(aes(x = Category, y = sampling_day, fill = Category)) +
@@ -505,8 +514,11 @@ sampling_day_df %>%
 If you like these boxplots, you can **include the code above into your .qmd file** and save the plot to your `figures` folder. 
 
 ::: {.rcode}
-```{r, eval = FALSE}
-ggsave("figures/sampling_timepoints_boxplots.png", height = 6, width = 9)
+```{r save_sampling_time_boxplot, eval = FALSE}
+ggsave(here(
+  "figures", 
+  "sampling_timepoints_boxplots.png"
+), height = 6, width = 9)
 ```
 :::
 
