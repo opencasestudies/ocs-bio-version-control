@@ -9,6 +9,7 @@ avataaars
 autoencoded
 automations
 Backhed
+BFG
 Bitbucket
 Bioinformatics
 BioOCS
@@ -71,6 +72,7 @@ lightbox
 lightgreen
 los
 macOS
+magrittr
 md
 metagenomic
 microbiome
@@ -79,6 +81,7 @@ ocs
 OpenScPCA
 Oshane
 OTTR
+ottrpal
 ottrproject
 Parnanen
 PersonID
