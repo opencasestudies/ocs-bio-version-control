@@ -203,7 +203,7 @@ While your pull request is open, any additional changes that you commit and push
 
 A pull request should be a set of changes that address a certain component of an analysis. Try to avoid combining multiple parts of a project in a single pull request. If you decide to start working on a different part of a project, you can create a new branch for this, and eventually submit a new pull request from that branch. 
 
-Opinions among experts differ, but most suggest that ideally pull requests should be between 50-250 lines changed, with 500 lines edging into the "too big" category. Smaller pull requests can make it easier for collaborators to spot mistakes.
+Opinions among experts differ, but most suggest that ideally pull requests should be between 50-250 lines changed, with 500 lines edging into the "too big" category. Smaller pull requests can make it easier for collaborators to spot mistakes (see [this justification for "bite-sized" pull requests](https://yihui.org/en/2018/02/bite-sized-pull-requests/)).
 
 Separating different parts of a project into multiple branches and pull requests is a good way to stay organized for complex projects that have multiple components in development at the same time. Using multiple branches and focused pull requests, each including a set of related commits, can make it easier to review the pull requests and to identify when and why changes were introduced to a project. Changes to files that depend on each other but relate to different issues can be addressed in a series of "stacked" pull requests (check out [GitHub's documentation about stacked pull requests](https://docs.github.com/en/pull-requests/how-tos/stacked-pull-requests) for more information).
 
