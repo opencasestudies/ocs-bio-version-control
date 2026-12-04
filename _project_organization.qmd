@@ -63,14 +63,18 @@ One thing that often surprises new Git users is that any empty folders may exist
 
 Recall that version control lets you track project files as they change throughout the research process. Therefore, there are some files that should always be tracked with version control, some files that should never be tracked with version control, and some files that depend more on personal preference. Deciding which files to track is another topic that different people take different approaches to, but there are some rules that are typically followed: 
 
-- track source files that you've written (such as `.R` scripts, `shell` scripts, `LaTeX` files, etc) 
-- track configuration files (such as `.gitignore`) that tell your tools how to interact with this repository
-- do not track intermediate files (such as log files), these are files that are generated automatically during a certain part of your workflow but are not needed on their own
-- sometimes track derived products (such as intermediate data, figures, or reports)
-  - this depends if you would like a copy of these products to live on GitHub
-  - this also depends on how you want other people to interact with figures or reports: do you want them to be able to view or download them from GitHub, or do you want them to download your data and scripts from GitHub and generate the outputs for themselves? 
-- do not track large data files that never change (we'll explain this more below)
-- typically avoid tracking binary files (unless you want them to be available on GitHub)
+- Track source files that you've written (such as `.R` scripts, `shell` scripts, `LaTeX` files, etc). 
+- Track configuration files (such as `.gitignore`) that tell your tools how to interact with this repository.
+- Do not track intermediate files that are generated automatically during a certain part of your workflow but are not needed on their own.
+- Sometimes track log files.
+  - Some people recommend tracking these files for reproducibility, especially if they include session info such as the output of `sessioninfo::session_info()`.
+  - Others recommend not tracking these files because they constantly change and can be regenerated from the source files.
+- Sometimes track derived products (such as intermediate data, figures, or reports).
+  - This depends if you would like a copy of these products to live on GitHub.
+  - This also depends on how you want other people to interact with figures or reports: do you want them to be able to view or download them from GitHub, or do you want them to download your data and scripts from GitHub and generate the outputs for themselves? 
+  - This also depends on how large the file is and how often it is edited. Figures and reports are often binary files, and can be large. Tracking many large binary files that change often can eventually take up a lot of space and slow down Git operations. However, tracking a small number of infrequently changing figures or reports is unlikely to cause storage or performance problems. 
+- Do not track large data files that never change (we'll explain this more below)
+- Do not track data or files that contain sensitive information, including personally identifiable information (PII), protected health information (PHI), or passwords. 
 
 <details> <summary> Binary files </summary>
 
