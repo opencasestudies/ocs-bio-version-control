@@ -23,6 +23,7 @@ cheatsheet
 Chu
 codebase
 Collab
+Collado
 counterintuitive
 CRediT
 css
@@ -67,6 +68,7 @@ july
 Lathouwers
 LFS
 knuth
+Lieber
 lightblue
 lightbox
 lightgreen
