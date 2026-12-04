@@ -21,6 +21,8 @@ Although this is not directly related to {{< glossary "version control">}}, ther
   - results folder for any results that should be shared or would take moderate or more computation to re-generate
 - scripts are numbered in the order that they should be run to generate results
 
+If you have a preferred file organization scheme for your lab or working group, it can save time and effort when creating new repositories to use a [GitHub template](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository). This lets you create an example repository with the typical files and folders that you expect to use in a project, and a member of your lab can make a new repository from this template instead of starting with an empty repository. See [this example of a template from the Lieber Institute](https://github.com/LieberInstitute/template_project). Starting from a template can also make it easier to ensure that AI-assisted work follows the organization and coding practices used in your lab.
+
 ::::
 :::
 
