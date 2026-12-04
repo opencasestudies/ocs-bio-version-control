@@ -1128,6 +1128,9 @@ Tips
     - If passwords, access tokens, API keys, or other credentials are accidentally committed and pushed to a remote repository on GitHub (either public or private), they should be considered compromised and changed as soon as possible, and all collaborators who work with that repository should be alerted. 
 
 - Use the issues page as a searchable and collaborative to-do list for your repository.
+- You may find yourself including code in your Git repository that you copied from a publicly available source. It is good practice to first commit the code that you are copying, along with a note and link to the original source. You can then modify it in subsequent commits. This lets you track which parts of your final code are from the original source and which parts are your own changes. 
+
+    - When you link to a file on GitHub, the URL will point to the version of the file currently shown in the `main` branch. If you would like to instead link to the exact version of a file that you viewed or copied from, GitHub allows you to create a [permalink](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files), which links to that file at a specific commit. This ensures that the linked content will not change even if the file is modified later.
 
 ::::
 :::
