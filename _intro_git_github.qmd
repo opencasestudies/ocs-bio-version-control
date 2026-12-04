@@ -238,7 +238,7 @@ In this case study we will practice both approaches. First, in the [following se
 
 We will start with GitHub. If you do not have an account, make one [here](https://github.com/signup). 
 
-When you choose a username, consider [advice](https://happygitwithr.com/github-acct) from Jenny Bryan (a data scientist who has thought a lot about version control). She suggests choosing a username that incorporates your real name and that you would be comfortable sharing with professional colleagues. 
+When you choose a username, consider [advice](https://happygitwithr.com/github-acct) from Jenny Bryan (a data scientist who has thought a lot about version control). She suggests choosing a username that incorporates your real name and that you would be comfortable sharing with professional colleagues. Additionally, Jeff Leek suggests [using a consistent handle across multiple platforms when possible](https://leanpub.com/modernscientist) (such as email and GitHub), and making it unique, personal to you, and short. This will make it easier for people to find your GitHub account. 
 
 ### Creating a new GitHub repository
 
