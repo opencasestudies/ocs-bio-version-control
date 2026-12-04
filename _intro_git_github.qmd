@@ -76,6 +76,19 @@ While both of these organizational systems can work well when carefully maintain
 
 At its core, version control lets the user track sequential changes to a set of files, with a short message attached to each version. Multiple people can work with the same version controlled folder, and different versions of files can automatically be merged, unless they are directly in conflict. 
 
+:::{.ai_box}
+::::{.ai_box_header}
+AI use considerations
+::::
+::::{.inner_block}
+
+As AI-assisted coding becomes more common, a frequent question is how to know what AI has changed. Using version control alongside AI-assisted coding helps you keep track of which files were changed and when, record when code was AI-assisted or AI-generated, review changes before incorporating them into your work, and revert changes when needed. GitHub also provides a convenient platform for you to review AI-generated code. 
+
+For guidance on using version control for AI-assisted coding, see [this article](https://zenvanriel.com/ai-engineer-blog/how-to-use-version-control-with-ai-code-generation/). Additionally, these [twelve quick tips for AI-assisted coding in science](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014428) provide practical recommendations for responsible AI use. Many of these recommendations are easier to implement with, or explicitly require, using version control.
+
+::::
+:::
+
 Our discussion of version control is inspired by the following two papers. They both provide a helpful introduction to version control with Git and GitHub. 
 
 :::{.reference_box}
