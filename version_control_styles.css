@@ -44,3 +44,241 @@
 .shell pre code {
   color: #24292e;
 }
+
+/* Shared styling for code containers */
+.rcode,
+.shell {
+  margin: 1em 0;
+}
+
+/* Labels */
+.rcode::before,
+.shell::before {
+  display: inline-block;
+  font-size: 0.75em;
+  font-weight: 600;
+  margin-bottom: 8px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  opacity: 1;
+  font-family: monospace;
+  color: #24292e;
+}
+
+.rcode::before {
+  content: "R";
+}
+
+.shell::before {
+  content: "Command line";
+}
+
+/* R code block */
+.rcode {
+  background-color: #bdeffc;
+  padding: 12px 16px;
+  border-radius: 6px;
+}
+
+/* Command line block */
+.shell {
+  background-color: #D6DCE5;
+  padding: 12px 16px;
+  border-radius: 6px;
+}
+
+.rcode pre code,
+.shell pre code {
+  color: #24292e;
+}
+
+/* Styling for workflow summary activity */
+/* Set up dimensions of cards and images */
+:root {
+  --card-width: 180px;
+  --card-height: 130px;
+}
+
+/* Set up workflow layout with grid */
+.workflow-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    var(--card-width) 40px var(--card-width) 40px var(--card-width);
+
+  gap: 16px;
+
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 40px;
+}
+
+.dropzone {
+
+  width: var(--card-width);
+  height: var(--card-height);
+
+  border: 3px dashed #bdbdbd;
+  border-radius: 12px;
+
+  background: #fafafa;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Create arrows */
+.arrow {
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.top-down-arrow {
+  transform: translateX(135px);
+}
+
+/* Set up layout of card bank */
+.bank {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, var(--card-width));
+
+  gap: 12px;
+
+  justify-content: center;
+
+  margin-top: 20px;
+}
+
+/* Set up each card */
+.card {
+
+  position: relative;
+
+  width: var(--card-width);
+  height: var(--card-height);
+
+  border: none;
+  border-radius: 0;
+
+  background: transparent;
+
+  overflow: hidden;
+
+  cursor: grab;
+}
+
+/* Control how image will look within card */
+.card img {
+
+  width: 95%;
+  height: 95%;
+
+  object-fit: contain;
+  
+  display: block;
+  margin: auto;
+}
+
+/* Control how link looks within the card */
+.card-link {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+
+  width: 22px;
+  height: 22px;
+
+  border-radius: 50%;
+  background: white;
+
+  text-decoration: none;
+  text-align: center;
+  line-height: 22px;
+  font-size: 14px;
+  z-index: 10;
+}
+
+/* Style for correct boxes after checking */
+.correct {
+
+  border: 4px solid #26734d;
+  background: #eef8f1;
+}
+
+/* Style for incorrect boxes after checking */
+.incorrect {
+
+  border: 4px solid #b22222;
+  background: #fff0f0;
+}
+
+/* Style if all cards are in correct order */
+.pass {
+
+  color: #26734d;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+/* Style if some cards in incorrect order */
+.fail {
+
+  color: #b22222;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+/* Style for buttons to check answers and reset board */
+button {
+
+  padding: 10px 20px;
+  margin-right: 10px;
+  font-size: 1rem;
+}
+
+#feedback {
+
+  margin-top: 20px;
+}
+
+.workflow-extend-right {
+  width: calc(100% + 200px);
+  max-width: none;
+}
+
+.workflow-wrapper {
+  overflow-x: auto;
+}
+
+.workflow-grid {
+  display: grid;
+
+  grid-template-columns:
+    var(--card-width) 40px var(--card-width) 40px var(--card-width);
+
+  gap: 16px;
+
+  align-items: center;
+  justify-content: start;
+
+  min-width: max-content;
+}
+
+.bank {
+  display: grid;
+  grid-template-columns: repeat(4, var(--card-width));
+
+  gap: 1px;
+
+  justify-content: start;
+
+  min-width: max-content;
+}

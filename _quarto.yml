@@ -49,6 +49,8 @@ format:
     toc: true
     toc-location: left
     license: "CC BY-NC 4.0"
+    include-after-body:
+      - assets/workflow-activity.html
 
 filters:
   - auto-add-ai-disclaimer.lua
