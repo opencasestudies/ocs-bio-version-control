@@ -50,7 +50,7 @@ ottrpal::include_slide("https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR
 
 Note that while reproducibility is an important consideration in the scientific process, a result that is reproducible is not necessarily correct or valid. Research can be reproducibly wrong. However, version control with Git and GitHub promotes transparent code and collaborative work with code review, and therefore provides more opportunities to identify and correct mistakes. 
 
-For additional recommendations about reproducible research practices, you can read [these course notes about reproducible research](https://lcolladotor.github.io/jhustatcomputing/posts/04-reproducible-research/).
+For additional recommendations and resources about reproducible research practices, you can read [these course notes about reproducible research](https://lcolladotor.github.io/jhustatcomputing/posts/04-reproducible-research/).
 
 ::::
 :::
@@ -75,6 +75,19 @@ ottrpal::include_slide("https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR
 While both of these organizational systems can work well when carefully maintained, they are time consuming and prone to error. Version control is a tool that makes it easier to manage sets of files for projects. It automates several of the processes described above, and makes others dramatically easier. While version control was originally made for software engineers to work together on large projects, it is now commonly used for scientific projects as well.
 
 At its core, version control lets the user track sequential changes to a set of files, with a short message attached to each version. Multiple people can work with the same version controlled folder, and different versions of files can automatically be merged, unless they are directly in conflict. 
+
+:::{.ai_box}
+::::{.ai_box_header}
+AI use considerations
+::::
+::::{.inner_block}
+
+As AI-assisted coding becomes more common, a frequent question is how to know what AI has changed. Using version control alongside AI-assisted coding helps you keep track of which files were changed and when, record when code was AI-assisted or AI-generated, review changes before incorporating them into your work, and revert changes when needed. GitHub also provides a convenient platform for you to review AI-generated code. 
+
+For guidance on using version control for AI-assisted coding, see [this article](https://zenvanriel.com/ai-engineer-blog/how-to-use-version-control-with-ai-code-generation/). Additionally, these [twelve quick tips for AI-assisted coding in science](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014428) provide practical recommendations for responsible AI use. Many of these recommendations are easier to implement with, or explicitly require, using version control.
+
+::::
+:::
 
 Our discussion of version control is inspired by the following two papers. They both provide a helpful introduction to version control with Git and GitHub. 
 
@@ -182,7 +195,9 @@ There are several benefits to pairing your local repositories with remote reposi
 Reproducibility considerations
 ::::
 ::::{.inner_block}
-A scientific paper is more reproducible if the data (or instructions to access the data) and code are publicly available, because other researchers can directly inspect and reproduce the analysis. While some papers have data and code "available upon request", hosting code (and data if appropriate) on GitHub makes it easier to share these files without requiring additional time and effort from the authors to respond to emails. This aligns with the open science movement, which aims to make research, data, and scientific software more transparent and accessible. Keeping project files in a GitHub repository also helps adhere to [FAIR principles](https://www.gofair.foundation/fair-principles), which suggest that digital resources should be findable, accessible, interoperable, and reusable.  
+A scientific paper is more reproducible if the data (or instructions to access the data) and code are publicly available, because other researchers can directly inspect and reproduce the analysis. This is much easier than trying to reconstruct an analysis based on the Methods section of a paper. Additionally, this reduces the reliance on the researcher(s) who initially ran the analysis to remember exactly what they did and why. 
+
+While some papers have data and code "available upon request", hosting code (and data if appropriate) on GitHub makes it easier to share these files without requiring additional time and effort from the authors to respond to emails. This aligns with the open science movement, which aims to make research, data, and scientific software more transparent and accessible. Keeping project files in a GitHub repository also helps adhere to [FAIR principles](https://www.gofair.foundation/fair-principles), which suggest that digital resources should be findable, accessible, interoperable, and reusable.  
 ::::
 :::
 
@@ -223,7 +238,7 @@ In this case study we will practice both approaches. First, in the [following se
 
 We will start with GitHub. If you do not have an account, make one [here](https://github.com/signup). 
 
-When you choose a username, consider [advice](https://happygitwithr.com/github-acct) from Jenny Bryan (a data scientist who has thought a lot about version control). She suggests choosing a username that incorporates your real name and that you would be comfortable sharing with professional colleagues. 
+When you choose a username, consider [advice](https://happygitwithr.com/github-acct) from Jenny Bryan (a data scientist who has thought a lot about version control). She suggests choosing a username that incorporates your real name and that you would be comfortable sharing with professional colleagues. Additionally, Jeff Leek suggests [using a consistent handle across multiple platforms when possible](https://leanpub.com/modernscientist) (such as email and GitHub), and making it unique, personal to you, and short. This will make it easier for people to find your GitHub account. 
 
 ### Creating a new GitHub repository
 
@@ -282,7 +297,7 @@ You may have files in your repository that you don't want to commit, such as lar
 
 <details> <summary> License </summary>
 
-A license is a legal document that states who can use your code. Although it may seem counterintuitive, a license typically makes your code more "open", which means that other people can use it with fewer restrictions. There are two main types of licenses used for most R projects hosted on GitHub: permissive (MIT) and copyleft (GPL). A permissive license means that people can use your code with minimal restrictions. A copyleft license means that any code that incorporates your code must also be open-source. You can read more about licenses for open-source projects [here](https://opensource.guide/legal/), or use [this resource](https://choosealicense.com) to see what license might be most appropriate for your project. 
+A [license]{#license} is a legal document that states who can use your code. Although it may seem counterintuitive, a license typically makes your code more "open", which means that other people can use it with fewer restrictions. There are two main types of licenses used for most R projects hosted on GitHub: permissive (MIT) and copyleft (GPL). A permissive license means that people can use your code with minimal restrictions. A copyleft license means that any code that incorporates your code must also be open-source. You can read more about licenses for open-source projects [here](https://opensource.guide/legal/), or use [this resource](https://choosealicense.com) to see what license might be most appropriate for your project. 
 
 </details>
 
@@ -742,7 +757,7 @@ A few pieces of advice to consider for your commit messages:
 
 - A commit message should be informative. Think of a collaborator (or yourself in a few months) reading the commit message. It should tell the reader why you've made this commit. Did you add a file? Did you fix a bug in the code? Did you remove an outdated data file? Your commit history, when maintained thoughtfully, can provide a record of why you made changes throughout a project. 
 - A commit message should be concise. Avoid adding too many unnecessary details here. The reader can always look at the differences in files for the commit to see exactly what you've done. 
-- In a public repository, the commit message will be visible to anyone and exist as long as the repository does. Make sure that your message is appropriate and you'd be comfortable with colleagues seeing it. 
+- In a public repository, commit messages will be visible to anyone and exist as long as the repository does. Make sure that your messages are appropriate and professional. Your future colleagues or job interviewers may check your commit messages someday!  
 
 ```{r, fig.alt="Examples of good commit messages and bad commit messages", out.width = "100%", echo = FALSE}
 ottrpal::include_slide("https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3f139628ce6_0_174#slide=id.g3f139628ce6_0_174")
@@ -836,7 +851,7 @@ Now, go to GitHub Desktop and do the following:
 - [ ] In the window that pops up, check that the "Name" field says `infant_gut_analysis` and the "Local path" field has the correct path to this folder on your computer. 
 - [ ] Leave the box "Initialize this repository with a README" unchecked (because a README is already included in the set of files). 
 - [ ] Under "Git Ignore", choose "R" (to give us the default `.gitignore` file for a project that uses R).
-- [ ] Under "License", choose "MIT License". 
+- [ ] Under "License", choose "MIT License" (one of the open-source friendly options, though in practice remember to follow our earlier [guidance on licenses](#license)). 
 - [ ] Click the button "Create Repository". 
 
 Great work, you have successfully turned your folder into a local Git repository! Next, we will need to make a remote repository on GitHub. GitHub Desktop makes this easy for us. 
@@ -1106,13 +1121,16 @@ Git is a piece of actively maintained software, and will continuously be updated
 Tips
 ::::
 ::::{.inner_block}
-- Commit often. A history will not be helpful if you run an entire analysis locally and then commit everything in a single commit. 
+- Commit often (commits are free and unlimited!). A history will not be helpful if you run an entire analysis locally and then commit everything in a single commit. 
 - If you are working on a repository with multiple contributors, make sure to pull each time you work in order to work on the most up-to-date version of the repository. If you don't, Git will let you know and help you to do so (check out this resource about more complicated [merging when you forgot to pull](https://medium.com/@Spritan/merge-vs-rebase-vs-fast-forward-mastering-git-integration-strategies-3ba8e652d93e)).  
 - Never use version control to track files with passwords or other sensitive information. If you have there are ways to remove these files and change the Git history, but this should be considered a last resort. Instead, add any files with sensitive information to your `.gitignore`.
 
     - If passwords, access tokens, API keys, or other credentials are accidentally committed and pushed to a remote repository on GitHub (either public or private), they should be considered compromised and changed as soon as possible, and all collaborators who work with that repository should be alerted. 
 
 - Use the issues page as a searchable and collaborative to-do list for your repository.
+- You may find yourself including code in your Git repository that you copied from a publicly available source. It is good practice to first commit the code that you are copying, along with a note and link to the original source. You can then modify it in subsequent commits. This lets you track which parts of your final code are from the original source and which parts are your own changes. 
+
+    - When you link to a file on GitHub, the URL will point to the version of the file currently shown in the `main` branch. If you would like to instead link to the exact version of a file that you viewed or copied from, GitHub allows you to create a [permalink](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files), which links to that file at a specific commit. This ensures that the linked content will not change even if the file is modified later.
 
 ::::
 :::
