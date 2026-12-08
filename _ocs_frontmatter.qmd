@@ -138,11 +138,7 @@ Include bioOCSdata package information once ready/applicable
 Prerequisites
 ::::
 ::::{.inner_block}
-:::{.prereq_box}
-::::{.prereq_box_header}
-Prerequisites
-::::
-::::{.inner_block}
+
 To follow along with this case study, you'll need the following installed:
 
 - R ([install here](https://www.r-project.org), ~500 MB including packages needed for this case study)
@@ -163,9 +159,6 @@ It will also be helpful to be have the following skills:
   - this is not necessary if using GitHub Desktop, as is suggested in this case study, however there are alternate instructions throughout the case study that use the command line to interact with Git
 
 You do not need to have any previous Git and GitHub knowledge or experience for this case study. 
-::::
-:::
-
 ::::
 :::
 
