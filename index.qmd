@@ -118,12 +118,6 @@ The following css code enables the tabset sections to have light yellow by defau
 
 {{< include _bibliography.qmd >}}
 
-## **Session Info**
-***
-
-```{r}
-options(width = 120)
-sessioninfo::session_info()
-```
+{{< include _session_info.qmd >}}
 
 {{< include _acknowledgements.qmd >}}
