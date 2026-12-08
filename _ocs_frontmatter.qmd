@@ -90,11 +90,11 @@ If the data isn't in the main github repository, be sure to describe and link to
 Keywords
 ::::
 ::::{.inner_block}
-* **Git**: Brief description
-* **GitHub**: Short definition
-* **reproducibility**: Quick note 
-* **meta-analysis**: description
-* **infant gut microbiome**: description 
+* **Git**: A popular version control software
+* **GitHub**: An online platform that integrates with Git
+* **Reproducibility**: The ability for someone else to run the same analysis on the same data and get the same results as the original researcher
+* **Meta-analysis**: An analysis that combines data or results from multiple studies investigating a common research question
+* **Infant gut microbiome**: A collection of microorganisms that live in the infant gut
 
 <!-- Note that keywords should be the types of words that you'd use for a conference abstract or grant submission; focus on the emerging tech or best practice that is being covered as well as the specific part of the task/analysis/visualization that is being shown. Just a quick way to overview what skills/topics are part of the case study -->
 
