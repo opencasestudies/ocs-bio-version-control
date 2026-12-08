@@ -37,12 +37,13 @@ glossary:
   show: true
 
 brand: _brand.yml
+validate-yaml: false
+citeproc: false
 format:
-  wordcount-html:
-    citeproc: false
+  html:
     filters:
       - at: pre-quarto
-        path: _extensions/andrewheiss/wordcount/citeproc.lua
+        path: multibib
       - at: pre-quarto
         path: _extensions/andrewheiss/wordcount/wordcount.lua
     code-copy: true
@@ -62,7 +63,5 @@ format:
 
 filters:
   - assets/auto-add-ai-disclaimer.lua
-  - multibib
   - assets/expandable-boxes.lua
-validate-yaml: false
-citeproc: false
+
