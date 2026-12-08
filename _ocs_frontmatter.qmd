@@ -109,19 +109,23 @@ Case study reviewers
 ::::
 ::::{.inner_block}
 
-* [Reviewer 1] provided their expert review throughout the development of this case study for the __ topic.
-* [Reviewer 2] provided their expert review in the planning, analysis, and narrative phases of development of this case study for the __ topic.
-* Ethicist [Jodyn Platt] provided their expert review of the ethical considerations of the case study.
-* [Reviewer q] provided their expert review on the educational strategies used throughout this case study.
+* [Candace Savonen] provided their expert review throughout the development of this case study for the version control topic.
+* [Casey Greene] provided their expert review throughout the development of this case study for the version control topic.
+* [Emma Lathouwers] provided their expert review throughout the development of this case study for the version control topic.
+* [Taylor Reiter] provided their expert review throughout the development of this case study for the version control and microbiome topic.
+* [Leonardo Collado-Torres] provided their expert review on the version control topic and data science education strategies used throughout this case study.
+* [Jodyn Platt] provided their expert review of the ethical considerations of the case study.
 
 <!--
 Author information
 -->
 
-[Reviewer 1]: some_url.html
-[Reviewer 2]: some_other_url.html
+[Candace Savonen]: https://www.cansavvy.com
+[Casey Greene]: https://greenelab.com/members/casey-greene.html 
+[Emma Lathouwers]: https://greenelab.com/members/emma-lathouwers.html 
+[Taylor Reiter]: https://taylorreiter.github.io
 [Jodyn Platt]: https://sph.umich.edu/faculty-profiles/platt-jodyn.html 
-[Reviewer q]: final_url.html
+[Leonardo Collado-Torres]: https://lcolladotor.github.io
 
 ::::
 :::
