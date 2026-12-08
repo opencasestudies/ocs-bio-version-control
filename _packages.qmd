@@ -48,7 +48,7 @@ Any package that has `TRUE` under `installed` is already installed, and any pack
 
 ::: {.rcode}
 ```{r, eval = FALSE}
-install.packages(packages)
+install.packages(c("here", "readxl", "dplyr", "readr", "ggplot2", "stringr", "sessioninfo"))
 ```
 :::
 
