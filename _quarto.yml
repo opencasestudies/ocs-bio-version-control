@@ -4,7 +4,6 @@ project:
     - "*.qmd"
     - "!resources/scripts/03_visualize_study_cohorts.qmd"
   output-dir: docs
-  resources: img/**
 
 website:
   title: "Biomedical Open Case Studies: Making version controlled reproducible analyses"
@@ -38,7 +37,13 @@ glossary:
 
 brand: _brand.yml
 format:
-  html:
+  wordcount-html:
+    citeproc: false
+    filters:
+      - at: pre-quarto
+        path: _extensions/andrewheiss/wordcount/citeproc.lua
+      - at: pre-quarto
+        path: _extensions/andrewheiss/wordcount/wordcount.lua
     code-copy: true
     code-block-bg: true
     grid:
@@ -51,6 +56,14 @@ format:
     license: "CC BY-NC 4.0"
     include-after-body:
       - assets/workflow-activity.html
+      - assets/img-hovertext.html
+    include-in-header:
+      text: |
+        <script src="assets/ai-disclaimer-sync.js"></script>
 
 filters:
-  - auto-add-ai-disclaimer.lua
+  - assets/auto-add-ai-disclaimer.lua
+  - multibib
+  - assets/expandable-boxes.lua
+validate-yaml: false
+citeproc: false
