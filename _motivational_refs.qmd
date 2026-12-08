@@ -63,8 +63,9 @@ document.addEventListener("DOMContentLoaded", function() {
   }
 
   // Inject specific notes using the corresponding citation keys by calling the function defined above
-  addNoteBefore('Wright_etal_2024', 'Open Case Studies project:');
-  addNoteBefore('Savonen_etal_2023', 'OTTR tool:');
+  addNoteBefore('wang2021metagenomic', 'Infant gut microbiome:');
+  addNoteBefore('blischak2016quick', 'Version control:');
+  addNoteBefore('bryan2018excuse', 'Version control:');
   // Add or remove citation notes here as needed for each reference in resources/motivational_refs.bib following the pattern addNoteBefore('{Reference ID from .bib file}', '{Topic description}:');
 
 });
