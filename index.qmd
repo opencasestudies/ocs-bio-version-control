@@ -1,14 +1,14 @@
 ---
-title: "**Biomedical Open Case Studies: {Fill In Title}**"
+title: "**Biomedical Open Case Studies: Making version controlled reproducible analyses**"
 lightbox: true
 bibliography: 
   main: resources/references.bib
   motivational: resources/motivational_refs.bib
 include-sections:
-  stat-los: false
+  stat-los: true
   lo-map: true
   data-import: true
-  data-exploration: false
+  data-exploration: true
   data-wrangling: true
   data-viz: true
   data-analysis: true
@@ -59,6 +59,8 @@ The following css code enables the tabset sections to have light yellow by defau
 :::
 
 {{< include _context.qmd >}}
+{{< include _intro_git_github.qmd >}}
+{{< include _project_organization.qmd >}}
 
 {{< include _data_description.qmd >}}
 
@@ -98,6 +100,7 @@ The following css code enables the tabset sections to have light yellow by defau
 
 :::
 
+{{< include _pull_requests.qmd >}}
 {{< include _summary.qmd >}}
 
 ::: {.content-hidden unless-meta="include-sections.main-q-table"}
@@ -106,6 +109,7 @@ The following css code enables the tabset sections to have light yellow by defau
 
 :::
 
+{{< include _troubleshooting.qmd >}}
 {{< include _suggested_hw.qmd >}}
 
 {{< include _additional_info.qmd >}}
@@ -114,12 +118,6 @@ The following css code enables the tabset sections to have light yellow by defau
 
 {{< include _bibliography.qmd >}}
 
-## **Session Info**
-***
-
-```{r}
-options(width = 120)
-sessioninfo::session_info()
-```
+{{< include _session_info.qmd >}}
 
 {{< include _acknowledgements.qmd >}}
