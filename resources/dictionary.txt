@@ -86,6 +86,7 @@ OTTR
 ottrpal
 ottrproject
 Parnanen
+permalink
 PersonID
 PII
 Pixabay
@@ -97,6 +98,7 @@ prereq
 px
 quarto
 qmd
+qs
 Rator
 rcode
 rda
@@ -105,7 +107,6 @@ readxl
 Reiter
 replicability
 replicable
-qs
 readr
 rebase
 Rebase
