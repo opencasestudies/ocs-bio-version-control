@@ -11,6 +11,7 @@ library(readxl)
 library(dplyr)
 library(ggplot2)
 library(stringr)
+library(sessioninfo)
 ```
 
 Package    | Use | Where this packages is used  
@@ -37,7 +38,7 @@ First, you can check if you already have some of these packages installed with t
 
 ::: {.rcode}
 ```{r, eval = FALSE}
-packages <- c("here", "readxl", "dplyr", "readr", "ggplot2", "stringr")
+packages <- c("here", "readxl", "dplyr", "readr", "ggplot2", "stringr", "sessioninfo")
 data.frame(packages, installed = 
              packages %in% rownames(installed.packages()))
 ```
@@ -47,7 +48,7 @@ Any package that has `TRUE` under `installed` is already installed, and any pack
 
 ::: {.rcode}
 ```{r, eval = FALSE}
-install.packages(c("here", "readxl", "dplyr", "readr", "ggplot2", "stringr"))
+install.packages(packages)
 ```
 :::
 
