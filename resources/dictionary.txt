@@ -89,6 +89,7 @@ PLoS
 png
 PowerShell
 prereq
+px
 quarto
 qmd
 Rator
