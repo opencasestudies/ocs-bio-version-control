@@ -16,13 +16,13 @@ library(sessioninfo)
 
 Package    | Use | Where this packages is used  
 ---------- |------------- | ----------------------------
-[here](https://here.r-lib.org) | To construct file paths within folders | [Data visualization](https://www.opencasestudies.org/ocs-bio-version-control/#data-visualization)
-[readxl](https://readxl.tidyverse.org){target="_blank"}      | To read Excel files into R | [Data import](https://www.opencasestudies.org/ocs-bio-version-control/#data-import)
-[dplyr](https://dplyr.tidyverse.org){target="_blank"}      | To combine and manipulate data tables | [Data import](https://www.opencasestudies.org/ocs-bio-version-control/#data-import), [Data exploration](https://www.opencasestudies.org/ocs-bio-version-control/#data-exploration), [Data wrangling](https://www.opencasestudies.org/ocs-bio-version-control/#data-wrangling), [Data visualization](https://www.opencasestudies.org/ocs-bio-version-control/#data-visualization), [Data analysis](https://www.opencasestudies.org/ocs-bio-version-control/#data-analysis)
-[readr](https://readr.tidyverse.org) | To read CSV files into R | [Data import](https://www.opencasestudies.org/ocs-bio-version-control/#data-import), [Data wrangling](https://www.opencasestudies.org/ocs-bio-version-control/#data-wrangling), [Data visualization](https://www.opencasestudies.org/ocs-bio-version-control/#data-visualization)
-[ggplot2](https://ggplot2.tidyverse.org) | To visualize data | [Data visualization](https://www.opencasestudies.org/ocs-bio-version-control/#data-visualization)
-[stringr](https://stringr.tidyverse.org) | To manipulate strings | [Data wrangling](https://www.opencasestudies.org/ocs-bio-version-control/#data-wrangling)
-[sessioninfo](https://doi.org/10.32614/CRAN.package.sessioninfo) | To provide information about the current R session, including package versions | [Additional information](https://www.opencasestudies.org/ocs-bio-version-control/#additional-information)
+[`here`](https://here.r-lib.org) | To construct file paths within folders | [Data visualization](https://www.opencasestudies.org/ocs-bio-version-control/#data-visualization)
+[`readxl`](https://readxl.tidyverse.org){target="_blank"}      | To read Excel files into R | [Data import](https://www.opencasestudies.org/ocs-bio-version-control/#data-import)
+[`dplyr`](https://dplyr.tidyverse.org){target="_blank"}      | To combine and manipulate data tables | [Data import](https://www.opencasestudies.org/ocs-bio-version-control/#data-import), [Data exploration](https://www.opencasestudies.org/ocs-bio-version-control/#data-exploration), [Data wrangling](https://www.opencasestudies.org/ocs-bio-version-control/#data-wrangling), [Data visualization](https://www.opencasestudies.org/ocs-bio-version-control/#data-visualization), [Data analysis](https://www.opencasestudies.org/ocs-bio-version-control/#data-analysis)
+[`readr`](https://readr.tidyverse.org) | To read CSV files into R | [Data import](https://www.opencasestudies.org/ocs-bio-version-control/#data-import), [Data wrangling](https://www.opencasestudies.org/ocs-bio-version-control/#data-wrangling), [Data visualization](https://www.opencasestudies.org/ocs-bio-version-control/#data-visualization)
+[`ggplot2`](https://ggplot2.tidyverse.org) | To visualize data | [Data visualization](https://www.opencasestudies.org/ocs-bio-version-control/#data-visualization)
+[`stringr`](https://stringr.tidyverse.org) | To manipulate strings | [Data wrangling](https://www.opencasestudies.org/ocs-bio-version-control/#data-wrangling)
+[`sessioninfo`](https://doi.org/10.32614/CRAN.package.sessioninfo) | To provide information about the current R session, including package versions | [Additional information](https://www.opencasestudies.org/ocs-bio-version-control/#additional-information)
 
 
 The first time we use a function, we will use `::` to indicate which package we are using. Unless we have overlapping function names, this is not necessary, but we will include it here to remind you which packages the functions come from.
