@@ -22,6 +22,7 @@ cheatsheet
 Chu
 codebase
 Collab
+Collado
 counterintuitive
 CRediT
 css
