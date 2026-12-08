@@ -11,6 +11,15 @@ Please update the access information (e.g., github link and data access)
 as well as any system or server requirements to work with the data
 -->
 
+:::{.disclaimer_box}
+::::{.disclaimer_box_header}
+Disclaimer
+::::
+::::{.inner_block}
+This case study is still under review by a team of experts. While it is complete and has undergone some review by experts, we are continuing to improve the case study. If you have any suggestions, please email us at <bioOCS@fredhutch.org>. This case study is scheduled to be finalized by December 15, 2026.
+::::
+:::
+
 <!-- this is how we add a tabset section that is not yellow -->
 
 ::: {.panel-tabset .white .frontmatter-tabs}
@@ -66,7 +75,7 @@ See the following example from a previous case study (prior to Motivation sectio
 GitHub repository
 ::::
 ::::{.inner_block}
-To access the GitHub repository for this case study see here: {LINK}
+To access the GitHub repository for this case study see here: [https://github.com/opencasestudies/ocs-bio-version-control](https://github.com/opencasestudies/ocs-bio-version-control)
 ::::
 :::
 
@@ -81,11 +90,11 @@ If the data isn't in the main github repository, be sure to describe and link to
 Keywords
 ::::
 ::::{.inner_block}
-* **Keyword 1**: Brief description
-* **Keyword 2**: Short definition
-* **Keyword 3**: Quick note 
-* ...
-* **Keyword n**: Small background
+* **Git**: Brief description
+* **GitHub**: Short definition
+* **reproducibility**: Quick note 
+* **meta-analysis**: description
+* **infant gut microbiome**: description 
 
 <!-- Note that keywords should be the types of words that you'd use for a conference abstract or grant submission; focus on the emerging tech or best practice that is being covered as well as the specific part of the task/analysis/visualization that is being shown. Just a quick way to overview what skills/topics are part of the case study -->
 
@@ -129,7 +138,34 @@ Include bioOCSdata package information once ready/applicable
 Prerequisites
 ::::
 ::::{.inner_block}
-Add a list of prerequisites here.
+:::{.prereq_box}
+::::{.prereq_box_header}
+Prerequisites
+::::
+::::{.inner_block}
+To follow along with this case study, you'll need the following installed:
+
+- R ([install here](https://www.r-project.org), ~500 MB including packages needed for this case study)
+- RStudio IDE ([install here](https://docs.posit.co/ide/user/download.html), ~1 GB), Positron ([install here](https://positron.posit.co/download.html), ~1 GB), or another Integrated Development Environment (IDE) compatible with R
+
+In the [introduction to Git and GitHub section](https://www.opencasestudies.org/ocs-bio-version-control/#introduction-to-git-and-github), you will follow steps to [install GitHub Desktop](https://www.opencasestudies.org/ocs-bio-version-control/#installing-github-desktop) or [to install Git](https://www.opencasestudies.org/ocs-bio-version-control/#installing-git). You will only need one or the other. If you would like to install this software before you start, you can follow these instructions:
+
+- GitHub Desktop ([install here](https://github.com/apps/desktop), ~1 GB)
+- Git ([instructions to install here](https://github.com/git-guides/install-git), ~50-150 MB)
+
+Installing R, either RStudio or Positron, and either GitHub Desktop or Git, will require ~3-4 GB of available storage. 
+
+It will also be helpful to be have the following skills:
+
+- basic R skills (many introductory courses can be found online, including [this one](https://hutchdatascience.org/Intro_to_R/))
+- familiarity with `dplyr` and `ggplot2`, or willingness to learn (these [`dplyr`](https://rstudio.github.io/cheatsheets/data-transformation.pdf) and [`ggplot2`](https://rstudio.github.io/cheatsheets/data-visualization.pdf) cheatsheets may be helpful, as well as the original [open case studies](https://www.opencasestudies.org/search.html))
+- OPTIONAL: command line skills (this [resource for basics with the command line](https://swcarpentry.github.io/shell-novice/key-points.html) may be helpful)
+  - this is not necessary if using GitHub Desktop, as is suggested in this case study, however there are alternate instructions throughout the case study that use the command line to interact with Git
+
+You do not need to have any previous Git and GitHub knowledge or experience for this case study. 
+::::
+:::
+
 ::::
 :::
 
