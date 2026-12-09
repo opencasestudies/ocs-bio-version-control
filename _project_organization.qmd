@@ -24,6 +24,14 @@ Although this is not directly related to {{< glossary "version control">}}, ther
 ::::
 :::
 
+[]{#decision-point-file-organization}
+
+:::{.decision-point}
+
+Choosing how to organize your files is another decision point that comes up when working with version control. You can follow the organization tips above, or use other strategies if your lab or research group have their own project organization practices. In general, it is helpful to have consistent organization within your own projects and within projects in the same lab/research group in order to minimize the cognitive overhead of understanding the organization of a new project or an old project that you haven't looked at for a while. 
+
+:::
+
 ## Organization of this project 
 ***
 
@@ -59,7 +67,13 @@ One thing that often surprises new Git users is that any empty folders may exist
 
 ### Which files to track with Git 
 
-Recall that version control lets you track project files as they change throughout the research process. Therefore, there are some files that should always be tracked with version control, some files that should never be tracked with version control, and some files that depend more on personal preference. Deciding which files to track is another topic that different people take different approaches to, but there are some rules that are typically followed: 
+[]{#decision-point-which-files}
+
+:::{.decision-point .open}
+
+Another decision that you must make while working with version control is which files to track. Guidance is provided below on some files that should always be tracked, some files that should never be tracked, and some files that depend on personal preference. Deciding which files to track is another topic that different people take different approaches to, but there are some rules that are typically followed
+
+:::
 
 - track source files that you've written (such as `.R` scripts, `shell` scripts, `LaTeX` files, etc) 
 - track configuration files (such as `.gitignore`) that tell your tools how to interact with this repository
