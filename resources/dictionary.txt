@@ -9,6 +9,7 @@ avataaars
 autoencoded
 automations
 Backhed
+BFG
 Bitbucket
 Bioinformatics
 BioOCS
@@ -67,11 +68,13 @@ july
 Lathouwers
 LFS
 knuth
+Lieber
 lightblue
 lightbox
 lightgreen
 los
 macOS
+magrittr
 md
 metagenomic
 microbiome
@@ -80,8 +83,10 @@ ocs
 OpenScPCA
 Oshane
 OTTR
+ottrpal
 ottrproject
 Parnanen
+permalink
 PersonID
 PII
 Pixabay
@@ -93,6 +98,7 @@ prereq
 px
 quarto
 qmd
+qs
 Rator
 rcode
 rda
@@ -101,7 +107,6 @@ readxl
 Reiter
 replicability
 replicable
-qs
 readr
 rebase
 Rebase
