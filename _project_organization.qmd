@@ -71,7 +71,7 @@ One thing that often surprises new Git users is that any empty folders may exist
 
 :::{.decision-point .open}
 
-Another decision that you must make while working with version control is which files to track. Guidance is provided below on some files that should always be tracked, some files that should never be tracked, and some files that depend on personal preference. Deciding which files to track is another topic that different people take different approaches to, but there are some rules that are typically followed
+Another decision that you must make while working with version control is which files to track. Guidance is provided below on some files that should always be tracked, some files that should never be tracked, and some files that depend on personal preference. Deciding which files to track is another topic that different people take different approaches to, but there are some rules that are typically followed, as described below:
 
 :::
 

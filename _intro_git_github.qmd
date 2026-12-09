@@ -139,7 +139,7 @@ ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YC
 
 :::{.decision-point}
 
-One common Git question is when and how often to make commits. Because commits are free and unlimited, and often provide helpful context for why you made changes, it can be better to make too many commits than not enough. One recommendation is to commit each time that you add a new feature to your code or fix a bug. You should be able to describe each commit with a single sentence; if you find yourself needing multiple sentences to describe the changes in a single commit then you may want to make more frequent commits in the future. 
+One common Git question is when and how often to make commits. Because commits are free and unlimited, and often provide helpful context for why you made changes, it can be better to err on the side of making too many commits than not enough. One recommendation is to commit each time that you add a new feature to your code or fix a bug. You should be able to describe each commit with a single sentence; if you find yourself needing multiple sentences to describe the changes in a single commit then you may want to make more frequent commits in the future. 
 
 :::
 
@@ -241,7 +241,7 @@ We will start with GitHub. If you do not have an account, make one [here](https:
 
 :::{.decision-point .open}
 
-When you choose a GitHub username, consider [advice](https://happygitwithr.com/github-acct) from Jenny Bryan (a data scientist who has thought a lot about version control). She suggests choosing a username that incorporates your real name and that you would be comfortable sharing with professional colleagues. 
+When you choose a GitHub username, consider [advice](https://happygitwithr.com/github-acct) from Jenny Bryan (a data scientist who has thought a lot about version control). She suggests choosing a username that incorporates your real name to make it findable and to use something that you'd be comfortable sharing with professional colleagues. 
 
 :::
 
