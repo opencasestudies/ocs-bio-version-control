@@ -529,7 +529,7 @@ ottrpal::include_slide("https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR
 This decision point map highlights the decisions made throughout the case study. Clicking on the title of each decision box will take you to the decision point box that discusses the choice in more detail. 
 
 ```{=html}
-  <iframe src="https://drive.google.com/file/d/1mEb4NYautoPhvTaVpUE7PtWepaWkXhZV/preview" width="100%" height="900px" allow="autoplay" style="border: none; border-top: 10px solid #000000"></iframe>
+  <iframe src="https://drive.google.com/file/d/1mEb4NYautoPhvTaVpUE7PtWepaWkXhZV/preview" width="100%" height="850px" allow="autoplay" style="border: none; border-top: 10px solid #000000"></iframe>
 ```
 
 
