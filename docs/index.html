@@ -573,7 +573,7 @@ Include bioOCSdata package information once ready/applicable
 <h2 class="anchored" data-anchor-id="how-to-use-this-case-study">How to Use This Case Study</h2>
 <div style="border: 4px solid black; padding: 1em;">
 <p>The purpose of this collection of case studies is to provide experiential guides that demonstrate the process and decision-making involved in working with real data (or use of a data science best practice).</p>
-<p><strong>Estimated Reading Time: </strong> 145 minutes (Allow additional time to follow along and perform the activities.)</p>
+<p><strong>Estimated Reading Time: </strong> 148 minutes (Allow additional time to follow along and perform the activities.)</p>
 <details>
 <summary>
 <strong>How is this calculated?</strong>
@@ -1145,6 +1145,13 @@ More information on how reproducibility fits into the scientific process.
 </div>
 </div>
 </div>
+<p><span id="decision-point-when-commit"></span></p>
+<details class="decision-point expandable-box">
+<summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
+<div class="expandable-box-content">
+<p>One common Git question is when and how often to make commits. Because commits are free and unlimited, and often provide helpful context for why you made changes, it can be better to err on the side of making too many commits than not enough. One recommendation is to commit each time that you add a new feature to your code or fix a bug. You should be able to describe each commit with a single sentence; if you find yourself needing multiple sentences to describe the changes in a single commit then you may want to make more frequent commits in the future.</p>
+</div>
+</details>
 <p>In the image below, a repository called <code>analysis_project</code> is tracked using version control, and it is made up of four commits. Each commit has a message that explains what work the commit represents. Within a commit, files can be added, edited, left unchanged, or deleted.</p>
 <div class="cell">
 <div class="cell-output-display">
@@ -1229,7 +1236,13 @@ More information on how reproducibility fits into the scientific process.
 </div>
 </div>
 </div>
-<p>Typically, it is easier to create a new repository remotely with GitHub when starting a version-controlled project from scratch. However, when you have already started work on a project and decide to version-control existing resources, you will want to create your new repository locally.</p>
+<p><span id="decision-point-new-repo"></span></p>
+<details class="decision-point expandable-box" open="">
+<summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
+<div class="expandable-box-content">
+<p>When creating a new repository, a decision point is whether to create it locally or remotely first. Typically, it is easier to create a new repository remotely with GitHub when starting a version-controlled project from scratch. However, when you have already started work on a project and decide to version-control existing files, you will typically want to create your new repository locally.</p>
+</div>
+</details>
 <p>In this case study we will practice both approaches. First, in the <a href="https://www.opencasestudies.org/ocs-bio-version-control/#getting-started-with-git-and-github">following section</a>, you will practice creating a new repository from GitHub and cloning it to your local computer. Later, in the <a href="https://www.opencasestudies.org/ocs-bio-version-control/#create-a-version-controlled-repository-for-your-project">section in which you create a repository for the case study analysis</a>, you will practice working with an existing set of files and version-controlling them locally with Git.</p>
 </section>
 </section>
@@ -1239,7 +1252,13 @@ More information on how reproducibility fits into the scientific process.
 <section id="creating-a-github-account" class="level3">
 <h3 class="anchored" data-anchor-id="creating-a-github-account">Creating a GitHub account</h3>
 <p>We will start with GitHub. If you do not have an account, make one <a href="https://github.com/signup">here</a>.</p>
-<p>When you choose a username, consider <a href="https://happygitwithr.com/github-acct">advice</a> from Jenny Bryan (a data scientist who has thought a lot about version control). She suggests choosing a username that incorporates your real name and that you would be comfortable sharing with professional colleagues.</p>
+<p><span id="decision-point-github-username"></span></p>
+<details class="decision-point expandable-box" open="">
+<summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
+<div class="expandable-box-content">
+<p>When you choose a GitHub username, consider <a href="https://happygitwithr.com/github-acct">advice</a> from Jenny Bryan (a data scientist who has thought a lot about version control). She suggests choosing a username that incorporates your real name to make it findable and to use something that you’d be comfortable sharing with professional colleagues.</p>
+</div>
+</details>
 </section>
 <section id="creating-a-new-github-repository" class="level3">
 <h3 class="anchored" data-anchor-id="creating-a-new-github-repository">Creating a new GitHub repository</h3>
@@ -1261,7 +1280,7 @@ More information on how reproducibility fits into the scientific process.
 <ul class="task-list">
 <li><label><input type="checkbox">Add a short description for this repository in the “Description” field.</label></li>
 <li><label><input type="checkbox">Toggle the button next to “Add README” to “On”.</label></li>
-<li><label><input type="checkbox">Leave the other default options (for now, we won’t worry about visibility, a template, a .gitignore, or a license).</label></li>
+<li><label><input type="checkbox">Leave the other default options (for this repository, we won’t worry about visibility, a template, a .gitignore, or a license).</label></li>
 <li><label><input type="checkbox">Click the “Create repository” button.</label></li>
 </ul>
 <div class="cell">
@@ -1273,8 +1292,13 @@ More information on how reproducibility fits into the scientific process.
 </div>
 </div>
 </div>
-<p>Use the drop-down sections to learn about each of the configuration options.</p>
-<hr>
+<p><span id="decision-point-new-github-repo"></span></p>
+<details class="decision-point expandable-box" open="">
+<summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
+<div class="expandable-box-content">
+<p>There are several decision points that come up when creating a new repository, including whether to make it public or private, whether to use a template, whether to include a README, a <code>.gitignore</code> file, or a license, and if so, which <code>.gitignore</code> template and license to choose. Use the drop-down sections to learn about each of these options.</p>
+</div>
+</details>
 <details>
 <summary>
 Visibility
@@ -1285,7 +1309,7 @@ Visibility
 <summary>
 Template
 </summary>
-<p>A template is an existing repository that you can use as a template for new repositories. A repository made from this template will have the same folders and files as the template repository. You can make any repository that you have access to into a template. Typically, you will not use a template when creating a new repository.</p>
+<p>A template is an existing repository that you can use as a basis for new repositories. A repository made from this template will have the same folders and files as the template repository. You can make any repository that you have access to into a template. While most repositories are started from scratch without a template, templates can be helpful when making a new repository that has the same organization as an existing repository.</p>
 </details>
 <details>
 <summary>
@@ -1297,7 +1321,7 @@ README
 <summary>
 .gitignore
 </summary>
-<p>You may have files in your repository that you don’t want to commit, such as large data files or intermediate files (we will discuss which files you may not want to commit later in the project organization <a href="https://www.opencasestudies.org/ocs-bio-version-control/#scientific-project-organization">section</a>). If there is a file that you don’t want to track with version control, you can add it to the .gitignore file, to tell Git to ignore it. When you click the down arrow next to “No .gitignore” it will provide several templates. For a project using R, the “R” template is a good place to start. It includes files often associated with projects in R that are not typically tracked with version control.</p>
+<p>You may have files in your repository that you don’t want to commit, such as large data files or intermediate files (we will discuss which files you may not want to commit later in the project organization <a href="https://www.opencasestudies.org/ocs-bio-version-control/#scientific-project-organization">section</a>). If there is a file that you don’t want to track with version control, you can add it to the <code>.gitignore</code> file, to tell Git to ignore it. When you click the down arrow next to “No .gitignore” it will provide several templates. For a project using R, the “R” template is a good place to start. It includes files often associated with projects in R that are not typically tracked with version control.</p>
 </details>
 <details>
 <summary>
@@ -1305,7 +1329,6 @@ License
 </summary>
 <p>A license is a legal document that states who can use your code. Although it may seem counterintuitive, a license typically makes your code more “open”, which means that other people can use it with fewer restrictions. There are two main types of licenses used for most R projects hosted on GitHub: permissive (MIT) and copyleft (GPL). A permissive license means that people can use your code with minimal restrictions. A copyleft license means that any code that incorporates your code must also be open-source. You can read more about licenses for open-source projects <a href="https://opensource.guide/legal/">here</a>, or use <a href="https://choosealicense.com">this resource</a> to see what license might be most appropriate for your project.</p>
 </details>
-<hr>
 <p>For more information on any of these components of a new repository, see GitHub’s <a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository">documentation</a> for creating new repositories.</p>
 <p>Once you click “Create repository”, you will be brought to the GitHub page for your repository. GitHub URLs all have the same format: <code>https://github.com/your_user_name/your_repository_name</code>.</p>
 <p>If you look at your repository, you will see that it has one file: <code>README.md</code> (often referred to as the project’s README). This is where you will document what is contained in your repository, and it will serve as a homepage for your project. It is written in Markdown, a language that can be used to format documents (you can find more information about how Markdown works and its syntax <a href="https://www.markdownguide.org">here</a>). You will now edit the README:</p>
@@ -1363,7 +1386,15 @@ An issue is a way to keep track of ideas, tasks to complete, errors to resolve, 
 </section>
 <section id="installing-github-desktop" class="level3">
 <h3 class="anchored" data-anchor-id="installing-github-desktop">Installing GitHub Desktop</h3>
-<p>Next, we will move from interacting with GitHub to interacting with Git. First, we recommend that you install GitHub Desktop. This is a GUI (graphical user interface) that makes it easier for us to interact with Git locally. While we will use GitHub Desktop in this case study, another common way to interact with Git is through the <button class="glossary"><span class="def">A window that lets a user interact with a computer through typing commands</span>command line</button> on your computer. If you are already comfortable using the command line, you may prefer this to GitHub Desktop. When we use GitHub Desktop for version control tasks in this case study, we will also provide the command line code for all Git operations.</p>
+<p>Next, we will move from interacting with GitHub to interacting with Git. First, we recommend that you install GitHub Desktop. This is a GUI (graphical user interface) that makes it easier for us to interact with Git locally. While we will use GitHub Desktop in this case study, another common way to interact with Git is through the <button class="glossary"><span class="def">A window that lets a user interact with a computer through typing commands</span>command line</button> on your computer. If you are already comfortable using the command line, you may prefer this to GitHub Desktop. Whenever we use GitHub Desktop for version control tasks in this case study, we will also provide the command line code for all Git operations.</p>
+<p><span id="decision-point-interact-git"></span></p>
+<details class="decision-point expandable-box">
+<summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
+<div class="expandable-box-content">
+<p>GitHub Desktop and the command line provide two different ways to interact with Git locally. The GitHub Desktop GUI uses buttons to interact with Git, which can be easier for some users. It also has helpful visualizations when troubleshooting, which many experienced Git users find very valuable. However, if you are already someone who uses the command line for other tasks, you may find it easier to type Git commands. It can be worth trying both tools to determine which one you would like to use.</p>
+<p>While we focus on GitHub Desktop and the command line in this case study, there are several other Git GUIs available, all with different strengths. Additionally, RStudio and Positron both have built-in GUIs that can be useful to avoid opening additional application windows.</p>
+</div>
+</details>
 <details>
 <summary>
 More information about the command line.
@@ -2013,6 +2044,15 @@ You may see examples in other Git tutorials using <code>git add .</code>, which 
 </div>
 </div>
 <p>Branches are also helpful when working with collaborators. If you are developing a new part of an analysis, you can do it in a separate branch. When you are ready for your collaborator to review your work, you can submit a <button class="glossary"><span class="def">A request to integrate a collection of commits from one branch (or from a fork) into another branch (or another repository)</span>pull request</button>, which is a request to merge your branch with the main branch. Your collaborator can review all of the changes between your <code>main</code> branch and the new branch, and either approve the pull request or request edits before merging. You can read more about pull requests in <a href="https://www.opencasestudies.org/ocs-bio-version-control/#pull-requests">this section</a>.</p>
+<p><span id="decision-point-when-branch"></span></p>
+<details class="decision-point expandable-box">
+<summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
+<div class="expandable-box-content">
+<p>Another version control decision point is when to start work on a new branch, instead of working directly on the <code>main</code> branch. This is up to personal preference.</p>
+<p>If you are working on a repository by yourself, you could always work on the <code>main</code> branch. However, some people like to work on a separate branch for each different feature or part of a project that they are working on, especially when working on multiple features at once.</p>
+<p>Branches are especially helpful when working on a repository with collaborators. In this scenario, you should make a new branch when you are about to start work on a new feature or part of a project. This is especially useful for code review by your collaborators, when you are eventually ready to merge your work into the <code>main</code> branch.</p>
+</div>
+</details>
 <section id="create-a-new-branch-for-this-analysis" class="level3">
 <h3 class="anchored" data-anchor-id="create-a-new-branch-for-this-analysis">Create a new branch for this analysis</h3>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
@@ -2099,6 +2139,13 @@ Project organization (similar to "Dashboard Basics" section in school shootings 
 </ul>
 </div>
 </div>
+<p><span id="decision-point-file-organization"></span></p>
+<details class="decision-point expandable-box">
+<summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
+<div class="expandable-box-content">
+<p>Choosing how to organize your files is another decision point that comes up when working with version control. You can follow the organization tips above, or use other strategies if your lab or research group have their own project organization practices. In general, it is helpful to have consistent organization within your own projects and within projects in the same lab/research group in order to minimize the cognitive overhead of understanding the organization of a new project or an old project that you haven’t looked at for a while.</p>
+</div>
+</details>
 <section id="organization-of-this-project" class="level2">
 <h2 class="anchored" data-anchor-id="organization-of-this-project">Organization of this project</h2>
 <hr>
@@ -2141,7 +2188,13 @@ The script <code>01_pull_study_data.R</code> generates <code>sample_metadata.csv
 </section>
 <section id="which-files-to-track-with-git" class="level3">
 <h3 class="anchored" data-anchor-id="which-files-to-track-with-git">Which files to track with Git</h3>
-<p>Recall that version control lets you track project files as they change throughout the research process. Therefore, there are some files that should always be tracked with version control, some files that should never be tracked with version control, and some files that depend more on personal preference. Deciding which files to track is another topic that different people take different approaches to, but there are some rules that are typically followed:</p>
+<p><span id="decision-point-which-files"></span></p>
+<details class="decision-point expandable-box" open="">
+<summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
+<div class="expandable-box-content">
+<p>Another decision that you must make while working with version control is which files to track. Guidance is provided below on some files that should always be tracked, some files that should never be tracked, and some files that depend on personal preference. Deciding which files to track is another topic that different people take different approaches to, but there are some rules that are typically followed, as described below:</p>
+</div>
+</details>
 <ul>
 <li>track source files that you’ve written (such as <code>.R</code> scripts, <code>shell</code> scripts, <code>LaTeX</code> files, etc)</li>
 <li>track configuration files (such as <code>.gitignore</code>) that tell your tools how to interact with this repository</li>
@@ -3661,8 +3714,14 @@ git push</code></pre>
 <h2 class="anchored" data-anchor-id="additional-notes-on-pull-requests">Additional notes on pull requests</h2>
 <hr>
 <p>While your pull request is open, any additional changes that you commit and push to this branch will be automatically added to the pull request.</p>
-<p>A pull request should be a set of changes that address a certain component of an analysis. Try to avoid combining multiple parts of a project in a single pull request. If you decide to start working on a different part of a project, you can create a new branch for this, and eventually submit a new pull request from that branch.</p>
+<p><span id="decision-point-when-pr"></span></p>
+<details class="decision-point expandable-box" open="">
+<summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
+<div class="expandable-box-content">
+<p>Another version control decision point is how many changes to include in a single pull request. A pull request should be a set of changes that address a certain component of an analysis. Try to avoid combining multiple parts of a project in a single pull request. If you decide to start working on a different part of a project, you can create a new branch for this, and eventually submit a new pull request from that branch.</p>
 <p>Opinions among experts differ, but most suggest that ideally pull requests should be between 50-250 lines changed, with 500 lines edging into the “too big” category. Smaller pull requests can make it easier for collaborators to spot mistakes.</p>
+</div>
+</details>
 <p>Separating different parts of a project into multiple branches and pull requests is a good way to stay organized for complex projects that have multiple components in development at the same time. Using multiple branches and focused pull requests, each including a set of related commits, can make it easier to review the pull requests and to identify when and why changes were introduced to a project. Changes to files that depend on each other but relate to different issues can be addressed in a series of “stacked” pull requests (check out <a href="https://docs.github.com/en/pull-requests/how-tos/stacked-pull-requests">GitHub’s documentation about stacked pull requests</a> for more information).</p>
 <hr>
 </section>
@@ -5098,7 +5157,7 @@ Wang, Shaopu, Shuqin Zeng, Muireann Egan, Paul Cherry, Conall Strain, Emilene Mo
  collate  en_US.UTF-8
  ctype    en_US.UTF-8
  tz       Etc/UTC
- date     2026-12-09
+ date     2026-12-10
  pandoc   3.1.1 @ /usr/local/bin/ (via rmarkdown)
 
 ─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
