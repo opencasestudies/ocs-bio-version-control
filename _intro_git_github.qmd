@@ -135,6 +135,14 @@ Similarly, if you continue working on a project without committing your changes,
 ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.h18f35fae74a7280_0_33#slide=id.h18f35fae74a7280_0_33")
 ```
 
+[]{#decision-point-when-commit}
+
+:::{.decision-point}
+
+One common Git question is when and how often to make commits. Because commits are free and unlimited, and often provide helpful context for why you made changes, it can be better to err on the side of making too many commits than not enough. One recommendation is to commit each time that you add a new feature to your code or fix a bug. You should be able to describe each commit with a single sentence; if you find yourself needing multiple sentences to describe the changes in a single commit then you may want to make more frequent commits in the future. 
+
+:::
+
 In the image below, a repository called `analysis_project` is tracked using version control, and it is made up of four commits. Each commit has a message that explains what work the commit represents. Within a commit, files can be added, edited, left unchanged, or deleted. 
 
 ```{r, fig.alt="Commits made to a repository called analysis_project. The first commit has the message 'Create repo and add data' and data.csv is added. The second commit has the message 'Add code to clean data' and data.csv has no change and code.R is added. The third commit has the message 'Add code for initial plots' and data.csv has no change and code.R is edited. The fourth commit has the message 'Fix plot themes' and data.csv has no change and code.R is edited.", out.width = "100%", echo = FALSE}
@@ -212,7 +220,13 @@ Send commits from the local version of a repository to the remote version of the
 ottrpal::include_slide("https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3d9461be06f_0_210#slide=id.g3d9461be06f_0_210")
 ```
 
-Typically, it is easier to create a new repository remotely with GitHub when started a version-controlled project from scratch. However, when you have already started work on a project and decide to version-control existing resources, you will want to create your new repository locally. 
+[]{#decision-point-new-repo}
+
+:::{.decision-point .open}
+
+When creating a new repository, a decision point is whether to create it locally or remotely first. Typically, it is easier to create a new repository remotely with GitHub when starting a version-controlled project from scratch. However, when you have already started work on a project and decide to version-control existing files, you will typically want to create your new repository locally. 
+
+:::
 
 In this case study we will practice both approaches. First, in the [following section](https://www.opencasestudies.org/ocs-bio-version-control/#getting-started-with-git-and-github), you will practice creating a new repository from GitHub and cloning it to your local computer. Later, in the [section in which you create a repository for the case study analysis](https://www.opencasestudies.org/ocs-bio-version-control/#create-a-version-controlled-repository-for-your-project), you will practice working with an existing set of files and version-controlling them locally with Git. 
 
@@ -223,7 +237,13 @@ In this case study we will practice both approaches. First, in the [following se
 
 We will start with GitHub. If you do not have an account, make one [here](https://github.com/signup). 
 
-When you choose a username, consider [advice](https://happygitwithr.com/github-acct) from Jenny Bryan (a data scientist who has thought a lot about version control). She suggests choosing a username that incorporates your real name and that you would be comfortable sharing with professional colleagues. 
+[]{#decision-point-github-username}
+
+:::{.decision-point .open}
+
+When you choose a GitHub username, consider [advice](https://happygitwithr.com/github-acct) from Jenny Bryan (a data scientist who has thought a lot about version control). She suggests choosing a username that incorporates your real name to make it findable and to use something that you'd be comfortable sharing with professional colleagues. 
+
+:::
 
 ### Creating a new GitHub repository
 
@@ -246,25 +266,30 @@ Next, do the following:
 
 - [ ] Add a short description for this repository in the "Description" field.
 - [ ] Toggle the button next to "Add README" to "On".
-- [ ] Leave the other default options (for now, we won't worry about visibility, a template, a .gitignore, or a license). 
+- [ ] Leave the other default options (for this repository, we won't worry about visibility, a template, a .gitignore, or a license). 
 - [ ] Click the "Create repository" button.
 
 ```{r, fig.alt="Creating new repository from GitHub", out.width = "100%", echo = FALSE}
 ottrpal::include_slide("https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3e1f8f72664_0_798#slide=id.g3e1f8f72664_0_798")
 ```
-Use the drop-down sections to learn about each of the configuration options. 
 
-***
+[]{#decision-point-new-github-repo}
+
+:::{.decision-point .open}
+
+There are several decision points that come up when creating a new repository, including whether to make it public or private, whether to use a template, whether to include a README, a `.gitignore` file, or a license, and if so, which `.gitignore` template and license to choose. Use the drop-down sections to learn about each of these options. 
+
+:::
 
 <details> <summary> Visibility </summary>
 
-By default your repository will be set to public, which means that anyone can view all of the files contained in it. If you would prefer that only you and collaborators that you add can view the contents, you can set the visibility to private. Please note that this is not ***truly*** private, so be careful not to host protected heath information (PHI) or other forms of data that require extra protection on GitHub even with a private repo.
+By default your repository will be set to public, which means that anyone can view all of the files contained in it. If you would prefer that only you and collaborators that you add can view the contents, you can set the visibility to private. Please note that this is not ***truly*** private, so be careful not to host protected health information (PHI) or other forms of data that require extra protection on GitHub even with a private repo.
 
 </details>
 
 <details> <summary> Template </summary>
 
-A template is an existing repository that you can use as a template for new repositories. A repository made from this template will have the same folders and files as the template repository. You can make any repository that you have access to into a template. Typically, you will not use a template when creating a new repository. 
+A template is an existing repository that you can use as a basis for new repositories. A repository made from this template will have the same folders and files as the template repository. You can make any repository that you have access to into a template. While most repositories are started from scratch without a template, templates can be helpful when making a new repository that has the same organization as an existing repository.
 
 </details>
 
@@ -276,7 +301,7 @@ We will discuss `README.md` files in more detail in the project organization [se
 
 <details> <summary> .gitignore </summary>
 
-You may have files in your repository that you don't want to commit, such as large data files or intermediate files (we will discuss which files you may not want to commit later in the project organization [section](https://www.opencasestudies.org/ocs-bio-version-control/#scientific-project-organization)). If there is a file that you don't want to track with version control, you can add it to the .gitignore file, to tell Git to ignore it. When you click the down arrow next to "No .gitignore" it will provide several templates. For a project using R, the "R" template is a good place to start. It includes files often associated with projects in R that are not typically tracked with version control.
+You may have files in your repository that you don't want to commit, such as large data files or intermediate files (we will discuss which files you may not want to commit later in the project organization [section](https://www.opencasestudies.org/ocs-bio-version-control/#scientific-project-organization)). If there is a file that you don't want to track with version control, you can add it to the `.gitignore` file, to tell Git to ignore it. When you click the down arrow next to "No .gitignore" it will provide several templates. For a project using R, the "R" template is a good place to start. It includes files often associated with projects in R that are not typically tracked with version control.
 
 </details>
 
@@ -285,8 +310,6 @@ You may have files in your repository that you don't want to commit, such as lar
 A license is a legal document that states who can use your code. Although it may seem counterintuitive, a license typically makes your code more "open", which means that other people can use it with fewer restrictions. There are two main types of licenses used for most R projects hosted on GitHub: permissive (MIT) and copyleft (GPL). A permissive license means that people can use your code with minimal restrictions. A copyleft license means that any code that incorporates your code must also be open-source. You can read more about licenses for open-source projects [here](https://opensource.guide/legal/), or use [this resource](https://choosealicense.com) to see what license might be most appropriate for your project. 
 
 </details>
-
-***
 
 For more information on any of these components of a new repository, see GitHub's [documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository) for creating new repositories.
 
@@ -333,7 +356,17 @@ An issue is a way to keep track of ideas, tasks to complete, errors to resolve, 
 
 ### Installing GitHub Desktop 
 
-Next, we will move from interacting with GitHub to interacting with Git. First, we recommend that you install GitHub Desktop. This is a GUI (graphical user interface) that makes it easier for us to interact with Git locally. While we will use GitHub Desktop in this case study, another common way to interact with Git is through the {{< glossary "command line">}} on your computer. If you are already comfortable using the command line, you may prefer this to GitHub Desktop. When we use GitHub Desktop for version control tasks in this case study, we will also provide the command line code for all Git operations.
+Next, we will move from interacting with GitHub to interacting with Git. First, we recommend that you install GitHub Desktop. This is a GUI (graphical user interface) that makes it easier for us to interact with Git locally. While we will use GitHub Desktop in this case study, another common way to interact with Git is through the {{< glossary "command line">}} on your computer. If you are already comfortable using the command line, you may prefer this to GitHub Desktop. Whenever we use GitHub Desktop for version control tasks in this case study, we will also provide the command line code for all Git operations.
+
+[]{#decision-point-interact-git}
+
+:::{.decision-point}
+
+GitHub Desktop and the command line provide two different ways to interact with Git locally. The GitHub Desktop GUI uses buttons to interact with Git, which can be easier for some users. It also has helpful visualizations when troubleshooting, which many experienced Git users find very valuable. However, if you are already someone who uses the command line for other tasks, you may find it easier to type Git commands. It can be worth trying both tools to determine which one you would like to use. 
+
+While we focus on GitHub Desktop and the command line in this case study, there are several other Git GUIs available, all with different strengths. Additionally, RStudio and Positron both have built-in GUIs that can be useful to avoid opening additional application windows. 
+
+:::
 
 <details> <summary> More information about the command line. </summary>
 
@@ -606,7 +639,7 @@ In order to open your Git-tracked repository as an RStudio project, do the follo
 - [ ] This should prompt you to open your file browser. Navigate to the folder called `my-first-repository`, which was created when you cloned the repository. 
 - [ ] Click "Create Project". 
 
-Once you do this, RStudio will open the project. If you look at the "Files" panel, you'll see the README that you made for `my-first-repository` on GitHub. You will additionally see a file called `my-first-repository.Rproj`. This file is automatically made by RStudio when opening a new project, and saves information about the project. You will also see a the file `.gitignore`. This is a minimal `.gitignore.`, listing four files created by RStudio that are typically not tracked with version control. 
+Once you do this, RStudio will open the project. If you look at the "Files" panel, you'll see the README that you made for `my-first-repository` on GitHub. You will additionally see a file called `my-first-repository.Rproj`. This file is automatically made by RStudio when opening a new project, and saves information about the project. You will also see the file `.gitignore`. This is a minimal `.gitignore.`, listing four files created by RStudio that are typically not tracked with version control. 
 
 #### Positron
 
@@ -717,7 +750,7 @@ git add my-first-repository.Rproj .gitignore
 ::::
 </details>
 
-Next, we will commit the staged files (remember, this is similar to creating a snapshot of these files, or to creating a save point in a video game). The command `git commit -m "..."` commits the staged files and the flag `-m` adds a commit messages. 
+Next, we will commit the staged files (remember, this is similar to creating a snapshot of these files, or to creating a save point in a video game). The command `git commit -m "..."` commits the staged files and the flag `-m` adds a commit message. 
 
 For this commit, you might use the summary "Add new file '01-calculations.R' to do calculations."  
 
@@ -1063,6 +1096,18 @@ ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YC
 ```
 
 Branches are also helpful when working with collaborators. If you are developing a new part of an analysis, you can do it in a separate branch. When you are ready for your collaborator to review your work, you can submit a {{< glossary "pull request" >}}, which is a request to merge your branch with the main branch. Your collaborator can review all of the changes between your `main` branch and the new branch, and either approve the pull request or request edits before merging. You can read more about pull requests in [this section](https://www.opencasestudies.org/ocs-bio-version-control/#pull-requests).
+
+[]{#decision-point-when-branch}
+
+:::{.decision-point}
+
+Another version control decision point is when to start work on a new branch, instead of working directly on the `main` branch. This is up to personal preference. 
+
+If you are working on a repository by yourself, you could always work on the `main` branch. However, some people like to work on a separate branch for each different feature or part of a project that they are working on, especially when working on multiple features at once. 
+
+Branches are especially helpful when working on a repository with collaborators. In this scenario, you should make a new branch when you are about to start work on a new feature or part of a project. This is especially useful for code review by your collaborators, when you are eventually ready to merge your work into the `main` branch. 
+
+:::
 
 ### Create a new branch for this analysis 
 

@@ -1,4 +1,9 @@
 
+<!--
+Replace the image with the appropriate case study slide image with a publicly viewable slide deck.
+See slidedeck here for example: https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3f9c5fef626_0_3&pli=1#slide=id.g3f9c5fef626_0_3
+See image here for example: https://www.opencasestudies.org/ocs-bio-version-control/
+-->
 
 :::{.outline }
 ```{r, fig.alt="Version control can help you keep track of changes over time, simplifying collaboration and letting you easily return to a previous version.", echo = FALSE, fig.align = "center"}
@@ -6,4 +11,7 @@ ottrpal::include_slide("https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR
 ```
 :::
 
-
+<!--
+please keep the following \ for a line break between the image and disclaimers
+-->
+\

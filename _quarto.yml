@@ -37,8 +37,15 @@ glossary:
   show: true
 
 brand: _brand.yml
+validate-yaml: false
+citeproc: false
 format:
   html:
+    filters:
+      - at: pre-quarto
+        path: _extensions/pandoc-ext/multibib/multibib.lua
+      - at: pre-quarto
+        path: _extensions/andrewheiss/wordcount/wordcount.lua
     code-copy: true
     code-block-bg: true
     grid:
@@ -49,6 +56,12 @@ format:
     toc: true
     toc-location: left
     license: "CC BY-NC 4.0"
+    include-in-header:
+      text: |
+        <script src="assets/ai-disclaimer-sync.js"></script>
+    include-after-body: assets/img-hovertext.html
 
 filters:
-  - auto-add-ai-disclaimer.lua
+  - assets/auto-add-ai-disclaimer.lua
+  - assets/expandable-boxes.lua
+

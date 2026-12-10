@@ -22,6 +22,7 @@ cheatsheet
 Chu
 codebase
 Collab
+Collado
 counterintuitive
 CRediT
 css
@@ -89,6 +90,7 @@ PLoS
 png
 PowerShell
 prereq
+px
 quarto
 qmd
 Rator
@@ -114,6 +116,7 @@ Rproj
 RStudio
 SampleID
 Savonen
+sessioninfo
 Shao
 stringr
 subdir
