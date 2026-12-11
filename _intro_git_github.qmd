@@ -910,7 +910,7 @@ Clicking this will bring you to the new GitHub repo that you just made for this 
 
 #### Command line 
 
-Open the command line, navigate to the folder `infant_gut_analysis` (wherever you saved it on your computer), and enter the following: 
+- [ ] Open the command line, navigate to the folder `infant_gut_analysis` (wherever you saved it on your computer), and enter the following: 
 
 :::: {.shell}
 ```bash
@@ -924,7 +924,7 @@ If you look into your folder you will not see any changes. However, this command
 
 Now we will stage and commit files.
 
-First, check which files are currently untracked or modified with `git status`.
+- [ ] First, check which files are currently untracked or modified with `git status`.
 
 :::: {.shell}
 ```bash
@@ -933,6 +933,8 @@ git status
 ::::
 
 When you run `git status`, look for files listed under "Untracked files" (new files not yet tracked) or "Changes not staged for commit" (modified files that have not yet been added). You can then choose which files to stage. In this repo, because the data is small and publicly available, we will stage and commit the data folders. If this is not the case for your data, you should avoid tracking the data folders and files with version control. Note that when you stage a folder (like `raw_data`), you stage all files within it.  
+
+- [ ] Stage and commit the relevant files with the following commands:
 
 :::: {.shell}
 ```bash
@@ -951,9 +953,9 @@ You may see examples in other Git tutorials using `git add .`, which stages all 
 
 Next, you will need to create an empty repository on GitHub. 
 
-- [ ] Go to [github.com/new](github.com/new) and create a new repository called `infant_gut_analysis`. Review [these steps](https://www.opencasestudies.org/ocs-bio-version-control/#creating-a-new-github-repository) if needed, but importantly, this time **do not check "Initialize with README", do not add a `.gitignore` file, and do not add a license**, this should be a fully empty repository. Copy the URL of this repository. 
-
-Now, return to the command line and enter (replacing the URL below with the URL that you just copied):
+- [ ] Go to [github.com/new](github.com/new) and create a new repository called `infant_gut_analysis`. Review [these steps](https://www.opencasestudies.org/ocs-bio-version-control/#creating-a-new-github-repository) if needed, but importantly, this time **do not check "Initialize with README", do not add a `.gitignore` file, and do not add a license**, this should be a fully empty repository. 
+- [ ] Copy the URL of this repository. 
+- [ ] Return to the command line and enter (replacing the URL below with the URL that you just copied):
 
 :::: {.shell}
 ```bash
@@ -961,7 +963,7 @@ git remote add origin https://github.com/your_username/infant_gut_analysis.git
 ```
 ::::
 
-Now, we'll push the files that we have locally to the remote repository on GitHub. Use the following command:
+- [ ] Push the files that we have locally to the remote repository on GitHub. Use the following command:
 
 :::: {.shell}
 ```bash
@@ -970,6 +972,14 @@ git push -u origin main
 ::::
 
 Since this is the first time pushing to the remote repository, we need the `-u` flag to tell Git to remember where to send our changes. The argument `origin` refers to the remote GitHub repository (that we set in the previous command), and `main` refers to the default version of the repository.
+
+:::{.troubleshooting}
+
+If the GitHub version of your repository is not fully empty, when you try to `git push`, this action will be rejected with an error message. The easiest solution here is to simply delete your GitHub repository and make a new one with the same name that is completely empty. 
+
+Another solution is to first pull with the command `git pull origin main --allow-unrelated-histories --no-rebase`, address any merge conflicts (see [here](https://www.opencasestudies.org/ocs-bio-version-control/#resolving-merge-conflicts) for how to fix merge conflicts), make a merge commit, and then try `git push -u origin main` again. 
+
+:::
 
 We would like to include a `.gitignore` file and license for this project. The easiest way to do this will be on GitHub, using existing templates. While the `.gitignore` template that we will use lists many files that won't actually be included in your project, there is no harm in including additional files in a `.gitignore` file that don't exist in the repository. 
 
@@ -1169,6 +1179,12 @@ Git is a piece of actively maintained software, and will continuously be updated
 
 :::
 
+::{.troubleshooting}
+
+If you would like to move from one branch to another but are not yet ready to commit the work on your current branch, see [this troubleshooting section](https://www.opencasestudies.org/ocs-bio-version-control/#moving-between-branches) for how to do that.
+
+:::
+
 ## Tips for Git and GitHub
 ***
 
@@ -1178,7 +1194,14 @@ Tips
 ::::
 ::::{.inner_block}
 - Commit often. A history will not be helpful if you run an entire analysis locally and then commit everything in a single commit. 
-- If you are working on a repository with multiple contributors, make sure to pull each time you work in order to work on the most up-to-date version of the repository. If you don't, Git will let you know and help you to do so (check out this resource about more complicated [merging when you forgot to pull](https://medium.com/@Spritan/merge-vs-rebase-vs-fast-forward-mastering-git-integration-strategies-3ba8e652d93e)).  
+- If you are working on a repository with multiple contributors, make sure to pull each time you work in order to work on the most up-to-date version of the repository. If you don't, Git will let you know and help you to do so (check out this resource about more complicated [merging when you forgot to pull](https://medium.com/@Spritan/merge-vs-rebase-vs-fast-forward-mastering-git-integration-strategies-3ba8e652d93e)). 
+
+:::{.troubleshooting}
+
+If pulling from a shared repository introduces a merge conflict, see [this troubleshooting section]((https://www.opencasestudies.org/ocs-bio-version-control/#resolving-merge-conflicts) for instructions for resolving merge conflicts. 
+
+:::
+
 - Never use version control to track files with passwords or other sensitive information. If you have there are ways to remove these files and change the Git history, but this should be considered a last resort. Instead, add any files with sensitive information to your `.gitignore`.
 
     - If passwords, access tokens, API keys, or other credentials are accidentally committed and pushed to a remote repository on GitHub (either public or private), they should be considered compromised and changed as soon as possible, and all collaborators who work with that repository should be alerted. 
