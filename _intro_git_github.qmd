@@ -581,6 +581,20 @@ Then, run the Git action that you were trying to do again. You should then be pr
 
 :::
 
+:::{.troubleshooting}
+
+Configuring Git and GitHub can often be tricky. GitHub Desktop typically makes this easier, but if you can't use GitHub Desktop and are having trouble with the command line, check out these additional resources:
+
+* If you are using R, the [`usethis`](https://cran.r-project.org/web/packages/usethis/index.html) package provides several helpful functions, including ones to configure Git and GitHub. These functions should be run in the console in RStudio or Positron.
+  
+  * The `usethis::use_git_config(user.name = "Your name", user.email = "Your email")` function will tell Git the name and email to associte with your commits.
+  * The `usethis::create_github_token()` function will take you to GitHub to generate a Personal Access Token (PAT).
+  * The `gitcreds::gitcreds_set()` function will prompt you to paste your PAT and will set up your credentials so you can push to and pull from GitHub (the `gitcreds` package is installed when you install the `usethis` package). 
+
+* Additional [documentation](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github#authenticating-with-the-command-line) for authenticating your GitHub account using the command line. 
+
+:::
+
 ### Creating a local clone of your GitHub repository 
 
 You've finished setting up GitHub, Git, and GitHub Desktop, great job! Now, we will {{< glossary "clone" >}} the remote repository you made on GitHub to make a copy on your computer (this will be your local repository). 
@@ -791,6 +805,12 @@ What makes each of these bad commit messages bad, and how might you improve them
 :::
 
 For more tips on writing commit messages, check out [this article](https://cbea.ms/git-commit/).
+
+:::{.troubleshooting}
+
+If you have made a commit message that you would like to amend (perhaps you have a typo that you'd like to fix, or maybe you realize that you described something incorrectly), see [this troubleshooting section](https://www.opencasestudies.org/ocs-bio-version-control/#amending-commit-messages).
+
+:::
 
 #### Pulling updates from GitHub
 
@@ -1158,6 +1178,7 @@ Tips
     - If passwords, access tokens, API keys, or other credentials are accidentally committed and pushed to a remote repository on GitHub (either public or private), they should be considered compromised and changed as soon as possible, and all collaborators who work with that repository should be alerted. 
 
 - Use the issues page as a searchable and collaborative to-do list for your repository.
+- Never create one Git repository within another Git repository.  
 
 ::::
 :::
