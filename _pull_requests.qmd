@@ -203,7 +203,9 @@ While your pull request is open, any additional changes that you commit and push
 
 :::{.troubleshooting}
 
-This means that if you realize you have additional content to add to a pull request after you have created it, you can simply stage, commit, and push those changes, and they will be added to the pull request. If you merge a pull request and then realize you have additional related changes to make, you can simply make a new pull request (and link to the original pull request in the new pull request by typing "#" followed by the number of the original pull request). 
+This means that if you realize you have additional content to add to a pull request after you have created it, you can simply stage, commit, and push those changes, and they will be added to the pull request. 
+
+If you merge a pull request and then realize you have additional related changes to make, you can simply make a new pull request (and link to the original pull request in the new pull request by typing "#" followed by the number of the original pull request). 
 
 :::
 
