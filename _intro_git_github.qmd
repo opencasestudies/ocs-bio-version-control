@@ -587,7 +587,7 @@ Configuring Git and GitHub can often be tricky. GitHub Desktop typically makes t
 
 * If you are using R, the [`usethis`](https://cran.r-project.org/web/packages/usethis/index.html) package provides several helpful functions, including ones to configure Git and GitHub. These functions should be run in the console in RStudio or Positron.
   
-  * The `usethis::use_git_config(user.name = "Your name", user.email = "Your email")` function will tell Git the name and email to associte with your commits.
+  * The `usethis::use_git_config(user.name = "Your name", user.email = "Your email")` function will tell Git the name and email to associate with your commits.
   * The `usethis::create_github_token()` function will take you to GitHub to generate a Personal Access Token (PAT).
   * The `gitcreds::gitcreds_set()` function will prompt you to paste your PAT and will set up your credentials so you can push to and pull from GitHub (the `gitcreds` package is installed when you install the `usethis` package). 
 
