@@ -1179,7 +1179,7 @@ Git is a piece of actively maintained software, and will continuously be updated
 
 :::
 
-::{.troubleshooting}
+:::{.troubleshooting}
 
 If you would like to move from one branch to another but are not yet ready to commit the work on your current branch, see [this troubleshooting section](https://www.opencasestudies.org/ocs-bio-version-control/#moving-between-branches) for how to do that.
 
