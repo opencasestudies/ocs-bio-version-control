@@ -1198,7 +1198,7 @@ Tips
 
 :::{.troubleshooting}
 
-If pulling from a shared repository introduces a merge conflict, see [this troubleshooting section]((https://www.opencasestudies.org/ocs-bio-version-control/#resolving-merge-conflicts) for instructions for resolving merge conflicts. 
+If pulling from a shared repository introduces a merge conflict, see [this troubleshooting section](https://www.opencasestudies.org/ocs-bio-version-control/#resolving-merge-conflicts) for instructions for resolving merge conflicts. 
 
 :::
 
