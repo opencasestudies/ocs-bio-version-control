@@ -140,6 +140,12 @@ clean_metadata <- readr::read_csv(here::here("processed_data",
 
 Now that you have created a new file and loaded packages and data, this is a good time to stage this new file and {{< glossary "commit">}} your work. 
 
+:::{.troubleshooting}
+
+If you've been making local changes, and when you go to stage and commit you realize that you're working on the wrong branch (for example, `main` instead of `study_comparison`), follow the instructions [in this troubleshooting section](https://www.opencasestudies.org/ocs-bio-version-control/#moving-work-between-branches) to move your work over to your desired branch.
+
+:::
+
 ::: {.panel-tabset}
 
 #### GitHub Desktop 
@@ -529,6 +535,12 @@ Next, add a commit with an appropriate commit message.
 git commit -m "Add plot of sampling time points and save plot in figures folder."
 ```
 ::::
+
+:::
+
+:::{.troubleshooting}
+
+If you realize that you have staged and committed a file that you actually don't want to track (maybe you committed a figure that you aren't planning to use and no longer want to track it with version control), follow the instructions [in this troubleshooting section](https://www.opencasestudies.org/ocs-bio-version-control/#removing-files-from-version-control) to remove files from version control (or the instructions in [this section](https://www.opencasestudies.org/ocs-bio-version-control/#removing-large-files-from-version-control) if you need to remove large files from version control).
 
 :::
 
