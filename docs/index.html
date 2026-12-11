@@ -98,9 +98,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-17ee283931a8710faae433a803b572d5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-17ee283931a8710faae433a803b572d5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-17ee283931a8710faae433a803b572d5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-790851476ad4947bbabc5be7542c132d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-790851476ad4947bbabc5be7542c132d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-790851476ad4947bbabc5be7542c132d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/quarto-contrib/glossary/glossary.css" rel="stylesheet">
 <script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
@@ -573,7 +573,7 @@ Include bioOCSdata package information once ready/applicable
 <h2 class="anchored" data-anchor-id="how-to-use-this-case-study">How to Use This Case Study</h2>
 <div style="border: 4px solid black; padding: 1em;">
 <p>The purpose of this collection of case studies is to provide experiential guides that demonstrate the process and decision-making involved in working with real data (or use of a data science best practice).</p>
-<p><strong>Estimated Reading Time: </strong> 148 minutes (Allow additional time to follow along and perform the activities.)</p>
+<p><strong>Estimated Reading Time: </strong> 152 minutes (Allow additional time to follow along and perform the activities.)</p>
 <details>
 <summary>
 <strong>How is this calculated?</strong>
@@ -1556,6 +1556,21 @@ If you are unable to install GitHub Desktop or would prefer not to install GitHu
 </div>
 </div>
 </div>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>Configuring Git and GitHub can often be tricky. GitHub Desktop typically makes this easier, but if you can’t use GitHub Desktop and are having trouble with the command line, check out these additional resources:</p>
+<ul>
+<li><p>If you are using R, the <a href="https://cran.r-project.org/web/packages/usethis/index.html"><code>usethis</code></a> package provides several helpful functions, including ones to configure Git and GitHub. These functions should be run in the console in RStudio or Positron.</p>
+<ul>
+<li>The <code>usethis::use_git_config()</code> function with arguments <code>user.name</code> and <code>user.email</code> will tell Git the name and email to associate with your commits.</li>
+<li>The <code>usethis::create_github_token()</code> function will take you to GitHub to generate a Personal Access Token (PAT).</li>
+<li>The <code>gitcreds::gitcreds_set()</code> function will prompt you to paste your PAT and will set up your credentials so you can push to and pull from GitHub (the <code>gitcreds</code> package is installed when you install the <code>usethis</code> package).</li>
+</ul></li>
+<li><p>Additional <a href="https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github#authenticating-with-the-command-line">documentation</a> for authenticating your GitHub account using the command line.</p></li>
+</ul>
+</div>
+</details>
 </section>
 <section id="creating-a-local-clone-of-your-github-repository" class="level3">
 <h3 class="anchored" data-anchor-id="creating-a-local-clone-of-your-github-repository">Creating a local clone of your GitHub repository</h3>
@@ -1742,6 +1757,12 @@ If you are using RStudio, you can also track the additional files that have been
 </div>
 </div>
 <p>For more tips on writing commit messages, check out <a href="https://cbea.ms/git-commit/">this article</a>.</p>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If you have made a commit message that you would like to amend (perhaps you have a typo that you’d like to fix, or maybe you realize that you described something incorrectly), see <a href="https://www.opencasestudies.org/ocs-bio-version-control/#amending-commit-messages">this troubleshooting section</a>.</p>
+</div>
+</details>
 </section>
 <section id="pulling-updates-from-github" class="level4">
 <h4 class="anchored" data-anchor-id="pulling-updates-from-github">Pulling updates from GitHub</h4>
@@ -1775,6 +1796,12 @@ If you are using RStudio, you can also track the additional files that have been
 </div>
 </div>
 </div>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If you have local changes that are not yet committed, and you try to pull changes from GitHub that overwrite the local changes, you will get an error that says “Your local changes to the following files would be overwritten by merge…”. Your two options here are to commit the uncommitted changes, or to <a href="https://git-scm.com/docs/git-stash">stash</a> them. When you stash changes, you temporarily remove them from your working directory, but Git saves them for you so you can reapply them later (in this scenario, you could reapply them after pulling).</p>
+</div>
+</details>
 </section>
 </section>
 <section id="what-youve-done" class="level3">
@@ -1839,18 +1866,25 @@ If you are using RStudio, you can also track the additional files that have been
 <p>Clicking this will bring you to the new GitHub repo that you just made for this project!</p>
 </div>
 <div id="tabset-12-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-12-2-tab">
-<p>Open the command line, navigate to the folder <code>infant_gut_analysis</code> (wherever you saved it on your computer), and enter the following:</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Open the command line, navigate to the folder <code>infant_gut_analysis</code> (wherever you saved it on your computer), and enter the following:</label></li>
+</ul>
 <div class="shell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb24"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> init <span class="at">-b</span> main</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>This command tells Git to create a Git repository in the current folder. Don’t worry about understanding the <code>-b main</code> part of the command for now, we will discuss it in a later section about branches.</p>
 <p>If you look into your folder you will not see any changes. However, this command creates a hidden <code>.git</code> folder within the current folder, which contains the files that are needed to start tracking this folder with Git.</p>
 <p>Now we will stage and commit files.</p>
-<p>First, check which files are currently untracked or modified with <code>git status</code>.</p>
+<ul class="task-list">
+<li><label><input type="checkbox">First, check which files are currently untracked or modified with <code>git status</code>.</label></li>
+</ul>
 <div class="shell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb25"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> status</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>When you run <code>git status</code>, look for files listed under “Untracked files” (new files not yet tracked) or “Changes not staged for commit” (modified files that have not yet been added). You can then choose which files to stage. In this repo, because the data is small and publicly available, we will stage and commit the data folders. If this is not the case for your data, you should avoid tracking the data folders and files with version control. Note that when you stage a folder (like <code>raw_data</code>), you stage all files within it.</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Stage and commit the relevant files with the following commands:</label></li>
+</ul>
 <div class="shell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb26"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> add README.md 01_pull_study_data.R 02_wrangle_data.R <span class="dt">\</span></span>
 <span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>  processed_data raw_data </span>
@@ -1865,17 +1899,27 @@ You may see examples in other Git tutorials using <code>git add .</code>, which 
 </details>
 <p>Next, you will need to create an empty repository on GitHub.</p>
 <ul class="task-list">
-<li><label><input type="checkbox">Go to <a href="github.com/new">github.com/new</a> and create a new repository called <code>infant_gut_analysis</code>. Review <a href="https://www.opencasestudies.org/ocs-bio-version-control/#creating-a-new-github-repository">these steps</a> if needed, but importantly, this time <strong>do not check “Initialize with README”, do not add a <code>.gitignore</code> file, and do not add a license</strong>, this should be a fully empty repository. Copy the URL of this repository.</label></li>
+<li><label><input type="checkbox">Go to <a href="github.com/new">github.com/new</a> and create a new repository called <code>infant_gut_analysis</code>. Review <a href="https://www.opencasestudies.org/ocs-bio-version-control/#creating-a-new-github-repository">these steps</a> if needed, but importantly, this time <strong>do not check “Initialize with README”, do not add a <code>.gitignore</code> file, and do not add a license</strong>, this should be a fully empty repository.</label></li>
+<li><label><input type="checkbox">Copy the URL of this repository.</label></li>
+<li><label><input type="checkbox">Return to the command line and enter (replacing the URL below with the URL that you just copied):</label></li>
 </ul>
-<p>Now, return to the command line and enter (replacing the URL below with the URL that you just copied):</p>
 <div class="shell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb27"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> remote add origin https://github.com/your_username/infant_gut_analysis.git</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>Now, we’ll push the files that we have locally to the remote repository on GitHub. Use the following command:</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Push the files that we have locally to the remote repository on GitHub. Use the following command:</label></li>
+</ul>
 <div class="shell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb28"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> push <span class="at">-u</span> origin main</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Since this is the first time pushing to the remote repository, we need the <code>-u</code> flag to tell Git to remember where to send our changes. The argument <code>origin</code> refers to the remote GitHub repository (that we set in the previous command), and <code>main</code> refers to the default version of the repository.</p>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If the GitHub version of your repository is not fully empty, when you try to <code>git push</code>, this action will be rejected with an error message. The easiest solution here is to simply delete your GitHub repository and make a new one with the same name that is completely empty.</p>
+<p>Another solution is to first pull with the command <code>git pull origin main --allow-unrelated-histories --no-rebase</code>, address any merge conflicts (see <a href="https://www.opencasestudies.org/ocs-bio-version-control/#resolving-merge-conflicts">here</a> for how to fix merge conflicts), make a merge commit, and then try <code>git push -u origin main</code> again.</p>
+</div>
+</details>
 <p>We would like to include a <code>.gitignore</code> file and license for this project. The easiest way to do this will be on GitHub, using existing templates. While the <code>.gitignore</code> template that we will use lists many files that won’t actually be included in your project, there is no harm in including additional files in a <code>.gitignore</code> file that don’t exist in the repository.</p>
 <ul class="task-list">
 <li><label><input type="checkbox">Open the GitHub repo page for <code>infant_gut_analysis</code>.</label></li>
@@ -2082,6 +2126,12 @@ A newer Git command to use with branches: <code>git switch</code>
 </div>
 </div>
 </div>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If you would like to move from one branch to another but are not yet ready to commit the work on your current branch, see <a href="https://www.opencasestudies.org/ocs-bio-version-control/#moving-between-branches">this troubleshooting section</a> for how to do that.</p>
+</div>
+</details>
 </section>
 </section>
 <section id="tips-for-git-and-github" class="level2">
@@ -2093,15 +2143,29 @@ A newer Git command to use with branches: <code>git switch</code>
 </div>
 <div class="inner_block">
 <ul>
-<li><p>Commit often. A history will not be helpful if you run an entire analysis locally and then commit everything in a single commit.</p></li>
-<li><p>If you are working on a repository with multiple contributors, make sure to pull each time you work in order to work on the most up-to-date version of the repository. If you don’t, Git will let you know and help you to do so (check out this resource about more complicated <a href="https://medium.com/@Spritan/merge-vs-rebase-vs-fast-forward-mastering-git-integration-strategies-3ba8e652d93e">merging when you forgot to pull</a>).<br>
-</p></li>
+<li>Commit often. A history will not be helpful if you run an entire analysis locally and then commit everything in a single commit.</li>
+<li>If you are working on a repository with multiple contributors, make sure to pull each time you work in order to work on the most up-to-date version of the repository. If you don’t, Git will let you know and help you to do so (check out this resource about more complicated <a href="https://medium.com/@Spritan/merge-vs-rebase-vs-fast-forward-mastering-git-integration-strategies-3ba8e652d93e">merging when you forgot to pull</a>).</li>
+</ul>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If pulling from a shared repository introduces a merge conflict, see <a href="https://www.opencasestudies.org/ocs-bio-version-control/#resolving-merge-conflicts">this troubleshooting section</a> for instructions for resolving merge conflicts.</p>
+</div>
+</details>
+<ul>
 <li><p>Never use version control to track files with passwords or other sensitive information. If you have there are ways to remove these files and change the Git history, but this should be considered a last resort. Instead, add any files with sensitive information to your <code>.gitignore</code>.</p>
 <ul>
 <li>If passwords, access tokens, API keys, or other credentials are accidentally committed and pushed to a remote repository on GitHub (either public or private), they should be considered compromised and changed as soon as possible, and all collaborators who work with that repository should be alerted.</li>
 </ul></li>
 <li><p>Use the issues page as a searchable and collaborative to-do list for your repository.</p></li>
+<li><p>Never create one Git repository within another Git repository.</p></li>
 </ul>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If you have put one Git repository inside of another Git repository, you have a few options. You could move the inner repository into another (non-Git) folder on your computer. If you would like to keep your file structure, with the outer folder as the Git repository and the inner folder as a normal folder within that Git repository, you will need to delete the hidden <code>.git</code> folder from the inner repository (you can do this from the command line, or from the file explorer/finder on a Windows/Mac).</p>
+</div>
+</details>
 </div>
 </div>
 <p>There are a lot of great examples of scientists using Git and GitHub to make their work more reproducible, to provide a convenient platform for collaboration, and to create an accessible website for their projects. For inspiration, check out some of these repositories:</p>
@@ -2846,6 +2910,12 @@ The <code>here()</code> function creates file paths that always start from the m
 </div>
 </div>
 <p>Now that you have created a new file and loaded packages and data, this is a good time to stage this new file and <button class="glossary"><span class="def">A snapshot of all files in a repository at a moment in time</span>commit</button> your work.</p>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If you’ve been making local changes, and when you go to stage and commit you realize that you’re working on the wrong branch (for example, <code>main</code> instead of <code>study_comparison</code>), follow the instructions <a href="https://www.opencasestudies.org/ocs-bio-version-control/#moving-work-between-branches">in this troubleshooting section</a> to move your work over to your desired branch.</p>
+</div>
+</details>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-19-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-19-1" role="tab" aria-controls="tabset-19-1" aria-selected="true" href="">GitHub Desktop</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-19-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-19-2" role="tab" aria-controls="tabset-19-2" aria-selected="false" href="">Command line</a></li></ul>
 <div class="tab-content">
@@ -3340,6 +3410,12 @@ While we use histograms to compare the sampling time points, you could also try 
 </div>
 </div>
 </div>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If you realize that you have staged and committed a file that you actually don’t want to track (maybe you committed a figure that you aren’t planning to use and no longer want to track it with version control), follow the instructions <a href="https://www.opencasestudies.org/ocs-bio-version-control/#removing-files-from-version-control">in this troubleshooting section</a> to remove files from version control (or the instructions in <a href="https://www.opencasestudies.org/ocs-bio-version-control/#removing-large-files-from-version-control">this section</a> if you need to remove large files from version control).</p>
+</div>
+</details>
 <p>Great job! You have now made plots to compare the study designs of the studies within the meta-analysis, and made several commits with informative messages that track the history of this analysis.</p>
 <hr>
 </section>
@@ -3714,6 +3790,13 @@ git push</code></pre>
 <h2 class="anchored" data-anchor-id="additional-notes-on-pull-requests">Additional notes on pull requests</h2>
 <hr>
 <p>While your pull request is open, any additional changes that you commit and push to this branch will be automatically added to the pull request.</p>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>This means that if you realize you have additional content to add to a pull request after you have created it, you can simply stage, commit, and push those changes, and they will be added to the pull request.</p>
+<p>If you merge a pull request and then realize you have additional related changes to make, you can simply make a new pull request (and link to the original pull request in the new pull request by typing “#” followed by the number of the original pull request).</p>
+</div>
+</details>
 <p><span id="decision-point-when-pr"></span></p>
 <details class="decision-point expandable-box" open="">
 <summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
@@ -3723,6 +3806,12 @@ git push</code></pre>
 </div>
 </details>
 <p>Separating different parts of a project into multiple branches and pull requests is a good way to stay organized for complex projects that have multiple components in development at the same time. Using multiple branches and focused pull requests, each including a set of related commits, can make it easier to review the pull requests and to identify when and why changes were introduced to a project. Changes to files that depend on each other but relate to different issues can be addressed in a series of “stacked” pull requests (check out <a href="https://docs.github.com/en/pull-requests/how-tos/stacked-pull-requests">GitHub’s documentation about stacked pull requests</a> for more information).</p>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If you are working on a branch to make a new pull request and you would like to integrate recent changes to <code>main</code> into your current branch (maybe you’ve recently merged a different pull request into <code>main</code>), follow the instructions in <a href="https://www.opencasestudies.org/ocs-bio-version-control/#integrating-updates-into-branch">this troubleshooting section</a>.</p>
+</div>
+</details>
 <hr>
 </section>
 </section>
@@ -5148,7 +5237,7 @@ Wang, Shaopu, Shuqin Zeng, Muireann Egan, Paul Cherry, Conall Strain, Emilene Mo
  collate  en_US.UTF-8
  ctype    en_US.UTF-8
  tz       Etc/UTC
- date     2026-12-10
+ date     2026-12-11
  pandoc   3.1.1 @ /usr/local/bin/ (via rmarkdown)
 
 ─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
