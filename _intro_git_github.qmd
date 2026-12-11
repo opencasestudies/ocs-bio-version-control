@@ -1209,6 +1209,12 @@ If pulling from a shared repository introduces a merge conflict, see [this troub
 - Use the issues page as a searchable and collaborative to-do list for your repository.
 - Never create one Git repository within another Git repository.  
 
+:::{.troubleshooting}
+
+If you have put one Git repository inside of another Git repository, you have a few options. You could move the inner repository into another (non-Git) folder on your computer. If you would like to keep your file structure, with the outer folder as the Git repository and the inner folder as a normal folder within that Git repository, you will need to delete the hidden `.git` folder from the inner repository (you can do this from the command line, or from the file explorer/finder on a Windows/Mac). 
+
+:::
+
 ::::
 :::
 
