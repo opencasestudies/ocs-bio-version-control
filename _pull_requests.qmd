@@ -219,4 +219,10 @@ Opinions among experts differ, but most suggest that ideally pull requests shoul
 
 Separating different parts of a project into multiple branches and pull requests is a good way to stay organized for complex projects that have multiple components in development at the same time. Using multiple branches and focused pull requests, each including a set of related commits, can make it easier to review the pull requests and to identify when and why changes were introduced to a project. Changes to files that depend on each other but relate to different issues can be addressed in a series of "stacked" pull requests (check out [GitHub's documentation about stacked pull requests](https://docs.github.com/en/pull-requests/how-tos/stacked-pull-requests) for more information).
 
+:::{.troubleshooting}
+
+If you are working on a branch to make a new pull request and you would like to integrate recent changes to `main` into your current branch (maybe you've recently merged a different pull request into `main`), follow the instructions in [this troubleshooting section](https://www.opencasestudies.org/ocs-bio-version-control/#integrating-updates-into-branch).
+
+:::
+
 ***
