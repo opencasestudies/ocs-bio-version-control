@@ -5,13 +5,16 @@ Now, we're going to put our evidence together to draw some conclusions about the
 
 First, recall the plots that we made.
 
-```{r, echo = FALSE, warning = FALSE, message = FALSE}
+```{r prep_data, echo = FALSE, warning = FALSE, message = FALSE}
 library(readr)
 library(here)
 library(dplyr)
 library(ggplot2)
-clean_metadata <- readr::read_csv(here::here("data", "wrangled", 
-                                             "clean_sample_metadata.csv"))
+clean_metadata <- readr::read_csv(here::here(
+  "data",
+  "wrangled",
+  "clean_sample_metadata.csv"
+))
 sample_counts <- clean_metadata %>%
   group_by(Study, Category) %>%
   count(name = "total")
@@ -26,51 +29,57 @@ study_order <- sample_counts %>%
 
 #### Sample size plot
 
-```{r, echo = FALSE, warning = FALSE, message = FALSE}
+```{r sample_size_plot_analysis, echo = FALSE, warning = FALSE, message = FALSE}
 sample_counts %>%
-  mutate(Study = factor(Study, levels = study_order)) %>%
-  ggplot(aes(x = Study, y = total, fill = Category)) +
-  geom_col(position = position_dodge()) +
-  scale_fill_viridis_d(begin = 0.1, end = 0.8) + 
-  theme_minimal() + 
-  labs(y = "Number of samples",
-       x = "Study",
-       title = "Number of Samples by Study and Category") + 
-  theme(plot.title = element_text(hjust = 0.5))
+     mutate(Study = factor(Study, levels = study_order)) %>%
+     ggplot(aes(x = Study, y = total, fill = Category)) +
+     geom_col(position = position_dodge()) +
+     scale_fill_viridis_d(begin = 0.1, end = 0.8) +
+     theme_minimal() +
+     labs(
+          y = "Number of samples",
+          x = "Study",
+          title = "Number of Samples by Study and Category"
+     ) +
+     theme(plot.title = element_text(hjust = 0.5))
 ```
 
 #### Sampling time plot option 1
 
-```{r, echo = FALSE, warning = FALSE, message = FALSE, fig.width = 7, fig.height = 10}
-sampling_day_df <- clean_metadata %>% filter(!is.na(sampling_day)) 
+```{r sampling_time_plot1_analysis, echo = FALSE, warning = FALSE, message = FALSE, fig.width = 7, fig.height = 10}
+sampling_day_df <- clean_metadata %>% filter(!is.na(sampling_day))
 sampling_day_df %>%
-    mutate(Study = factor(Study, levels = study_order)) %>%
-    ggplot(aes(x = sampling_day, fill = Category, group = Category)) +
-    geom_histogram(position = position_dodge(), bins = 20) +
-    facet_wrap(~Study, scale = "free_y", ncol = 1) +
-    labs(x = "Days since birth at sampling",
-         y = "Count",
-         title = "Distribution of sampling day across studies") + 
-    scale_fill_viridis_d(begin = 0.1, end = 0.8) + 
-    theme_minimal() + 
-    theme(plot.title = element_text(hjust = 0.5))
+     mutate(Study = factor(Study, levels = study_order)) %>%
+     ggplot(aes(x = sampling_day, fill = Category, group = Category)) +
+     geom_histogram(position = position_dodge(), bins = 20) +
+     facet_wrap(~Study, scale = "free_y", ncol = 1) +
+     labs(
+          x = "Days since birth at sampling",
+          y = "Count",
+          title = "Distribution of sampling day across studies"
+     ) +
+     scale_fill_viridis_d(begin = 0.1, end = 0.8) +
+     theme_minimal() +
+     theme(plot.title = element_text(hjust = 0.5))
 ```
 
 #### Sampling time plot option 2
 
-```{r, echo = FALSE, warning = FALSE, message = FALSE, fig.width = 7, fig.height = 10}
-sampling_day_df <- clean_metadata %>% filter(!is.na(sampling_day)) 
+```{r sampling_time_plot2_analysis, echo = FALSE, warning = FALSE, message = FALSE, fig.width = 7, fig.height = 10}
+sampling_day_df <- clean_metadata %>% filter(!is.na(sampling_day))
 sampling_day_df %>%
-  mutate(Study = reorder(Study, sampling_day, FUN = max)) %>%
-  ggplot(aes(x = sampling_day, fill = Category, group = Category)) +
-  geom_histogram(position = position_dodge(), bins = 20) +
-  facet_wrap(~Study, scale = "fixed", ncol = 1) +
-  labs(x = "Days since birth at sampling",
-       y = "Count",
-       title = "Distribution of sampling day across studies") + 
-  scale_fill_viridis_d(begin = 0.1, end = 0.8) + 
-  theme_minimal() + 
-  theme(plot.title = element_text(hjust = 0.5))
+     mutate(Study = reorder(Study, sampling_day, FUN = max)) %>%
+     ggplot(aes(x = sampling_day, fill = Category, group = Category)) +
+     geom_histogram(position = position_dodge(), bins = 20) +
+     facet_wrap(~Study, scale = "fixed", ncol = 1) +
+     labs(
+          x = "Days since birth at sampling",
+          y = "Count",
+          title = "Distribution of sampling day across studies"
+     ) +
+     scale_fill_viridis_d(begin = 0.1, end = 0.8) +
+     theme_minimal() +
+     theme(plot.title = element_text(hjust = 0.5))
 ```
 
 :::
@@ -78,22 +87,24 @@ sampling_day_df %>%
 Additionally, we can make a summary table for a concise view of some study design features of these studies.
 
 ::: {.rcode}
-```{r}
+```{r summary_table}
 clean_metadata %>%
-  # group data by study and category 
+  # group data by study and category
   group_by(Study, Category) %>%
   # calculate the number of unique people in each study and category
-  summarise(n_person = dplyr::n_distinct(PersonID),
-            # calculate the number of unique samples in each study and category
-            n_sample = n_distinct(SampleID),
-            # calculate the number of unique days at which samples were taken in 
-            # each study and category 
-            n_time = n_distinct(sampling_paper),
-            # calculate first sampling day for each study and category
-            min_time = min(sampling_day, na.rm = TRUE),
-            # calculate last sampling day for each study and category
-            max_time = max(sampling_day, na.rm = TRUE),
-            .groups = "drop")
+  summarise(
+    n_person = dplyr::n_distinct(PersonID),
+    # calculate the number of unique samples in each study and category
+    n_sample = n_distinct(SampleID),
+    # calculate the number of unique days at which samples were taken in
+    # each study and category
+    n_time = n_distinct(sampling_paper),
+    # calculate first sampling day for each study and category
+    min_time = min(sampling_day, na.rm = TRUE),
+    # calculate last sampling day for each study and category
+    max_time = max(sampling_day, na.rm = TRUE),
+    .groups = "drop"
+  )
 ```
 :::
 

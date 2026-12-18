@@ -45,12 +45,14 @@ For that experiment or analysis to be reproducible, a **new** researcher needs t
 Finally, conclusions from an experiment or analysis are replicable if a **new** researcher can run the same experiment or analysis with **new** data and draw the same conclusions. 
 
 ```{r, fig.alt="A staircase of repeatability, reproducibility, and replicability, leading to a reliable scientific result", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3f2d5a3e170_0_0#slide=id.g3f2d5a3e170_0_0")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3f2d5a3e170_0_0#slide=id.g3f2d5a3e170_0_0"
+)
 ```
 
 Note that while reproducibility is an important consideration in the scientific process, a result that is reproducible is not necessarily correct or valid. Research can be reproducibly wrong. However, version control with Git and GitHub promotes transparent code and collaborative work with code review, and therefore provides more opportunities to identify and correct mistakes. 
 
-For additional recommendations about reproducible research practices, you can read [these course notes about reproducible research](https://lcolladotor.github.io/jhustatcomputing/posts/04-reproducible-research/).
+For additional recommendations and resources about reproducible research practices, you can read [these course notes about reproducible research](https://lcolladotor.github.io/jhustatcomputing/posts/04-reproducible-research/).
 
 ::::
 :::
@@ -63,18 +65,30 @@ For additional recommendations about reproducible research practices, you can re
 Consider a typical workflow when you have a project with multiple files (for example: data, code, resulting figures). You likely have a folder on your computer where you keep these files. When you edit a file and save it, you have access to the most recent version. You might run into a situation where you want to try something new, so you save `project_file_old.R` along with `project_file_updated.R` or perhaps `project_file_july_2026.R` or eventually `project_file_final_version_4_final.R`. If you haven't saved an older version of a file but you wish you could revert to the version from last week before you tried something new, you would be out of luck. 
 
 ```{r, fig.alt="File organization without version control, working alone", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3eb20c49c0b_0_0#slide=id.g3eb20c49c0b_0_0")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3eb20c49c0b_0_0#slide=id.g3eb20c49c0b_0_0"
+)
 ```
 
 Similarly, think about how you might work on that same project with a collaborator. Perhaps you both have a folder on your computer for that project. When you make an update, you email the file to your collaborator, and they copy that update into their file, or save your file in their folder. Perhaps the two of you update the same file at the same time. Then you have to go through line by line to merge the updates into a single version of the file. 
 
 ```{r, fig.alt="File organization without version control, working with a collaborator", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3f139628ce6_0_2#slide=id.g3f139628ce6_0_2")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3f139628ce6_0_2#slide=id.g3f139628ce6_0_2"
+)
 ```
 
 While both of these organizational systems can work well when carefully maintained, they are time consuming and prone to error. Version control is a tool that makes it easier to manage sets of files for projects. It automates several of the processes described above, and makes others dramatically easier. While version control was originally made for software engineers to work together on large projects, it is now commonly used for scientific projects as well.
 
 At its core, version control lets the user track sequential changes to a set of files, with a short message attached to each version. Multiple people can work with the same version controlled folder, and different versions of files can automatically be merged, unless they are directly in conflict. 
+
+:::{.ai-considerations}
+
+As AI-assisted coding becomes more common, a frequent question is how to know what AI has changed. Using version control alongside AI-assisted coding helps you keep track of which files were changed and when, record when code was AI-assisted or AI-generated, review changes before incorporating them into your work, and revert changes when needed. GitHub also provides a convenient platform for you to review AI-generated code. 
+
+For guidance on using version control for AI-assisted coding, see [this article](https://zenvanriel.com/ai-engineer-blog/how-to-use-version-control-with-ai-code-generation/). Additionally, these [twelve quick tips for AI-assisted coding in science](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014428) provide practical recommendations for responsible AI use. Many of these recommendations are easier to implement with, or explicitly require, using version control.
+
+:::
 
 Our discussion of version control is inspired by the following two papers. They both provide a helpful introduction to version control with Git and GitHub. 
 
@@ -96,7 +110,9 @@ Version control resources:
 Git is a version control tool, and GitHub is a website for hosting files that are tracked with Git. Git works locally on your computer to record different versions of a project, and GitHub works online to provide a digital backup of files, let you connect with collaborators, and optionally create a web presence for your project. 
 
 ```{r, fig.alt="Git is a piece of software that tracks versions of project files locally on a computer, while GitHub is a website that hosts a version-controlled project remotely online", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f94a4bdf40_0_0#slide=id.g3f94a4bdf40_0_0")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f94a4bdf40_0_0#slide=id.g3f94a4bdf40_0_0"
+)
 ```
 
 ### Git
@@ -126,13 +142,17 @@ A snapshot of the files in a repository at a certain time.
 Another way to think about a commit is as a save point in a video game. Just as a player can return to a previously saved game state, a researcher can return to a previous commit. In a video game, if you progress past a save point and lose a life, you typically restart from the most recent save rather than from an arbitrary moment in the game. 
 
 ```{r, fig.alt="Commits are like video games, where when you die you can return to the game at a previous save point.", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.h18f35fae74a7280_0_0#slide=id.h18f35fae74a7280_0_0")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.h18f35fae74a7280_0_0#slide=id.h18f35fae74a7280_0_0"
+)
 ```
 
 Similarly, if you continue working on a project without committing your changes, those updates will not be recorded in the version control history. Because Git only records the state of a project when a commit is made, you can return to versions of your files that were saved in commits, but not to arbitrary moments between commits. However, Git is more forgiving than a typical video game. While video games often limit your number of available save points, Git allows you to create as many commits as you need and retains the history of all commits, making it easy to revisit earlier versions of your work.
 
 ```{r, fig.alt="Commits are like video games, where when you can view or return to a project at any commit.", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.h18f35fae74a7280_0_33#slide=id.h18f35fae74a7280_0_33")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.h18f35fae74a7280_0_33#slide=id.h18f35fae74a7280_0_33"
+)
 ```
 
 []{#decision-point-when-commit}
@@ -146,13 +166,17 @@ One common Git question is when and how often to make commits. Because commits a
 In the image below, a repository called `analysis_project` is tracked using version control, and it is made up of four commits. Each commit has a message that explains what work the commit represents. Within a commit, files can be added, edited, left unchanged, or deleted. 
 
 ```{r, fig.alt="Commits made to a repository called analysis_project. The first commit has the message 'Create repo and add data' and data.csv is added. The second commit has the message 'Add code to clean data' and data.csv has no change and code.R is added. The third commit has the message 'Add code for initial plots' and data.csv has no change and code.R is edited. The fourth commit has the message 'Fix plot themes' and data.csv has no change and code.R is edited.", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3fade600e50_0_0#slide=id.g3fade600e50_0_0")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3fade600e50_0_0#slide=id.g3fade600e50_0_0"
+)
 ```
 
 Each time that you tell Git to commit a version of your project, it will save it as a series of changes that list the differences between each file in the most recent commit and the current commit. We can look closer at an individual file and see how it changes across commits. 
 
 ```{r, fig.alt="Changes to code.R file across commits. In Commit 2 the file is added, and code is added (denoted with plus marks) to load the data and remove missing ids. In Commit 3 the original code is still there, and code to plot is added afterwards (again denoted with plus marks). In Commit 4, one old line of code making the plot is removed and two new lines are added.", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g409bc527eed_0_33#slide=id.g409bc527eed_0_33")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g409bc527eed_0_33#slide=id.g409bc527eed_0_33"
+)
 ```
 
 Here you can see that green colored sections are additions and red colored sections are deletions. Git will not automatically make commits for you. You need to decide when to commit. If you want to return to a previous version of a project, you can only return to the version of files at any commit.
@@ -190,7 +214,9 @@ There are several benefits to pairing your local repositories with remote reposi
 Reproducibility considerations
 ::::
 ::::{.inner_block}
-A scientific paper is more reproducible if the data (or instructions to access the data) and code are publicly available, because other researchers can directly inspect and reproduce the analysis. While some papers have data and code "available upon request", hosting code (and data if appropriate) on GitHub makes it easier to share these files without requiring additional time and effort from the authors to respond to emails. This aligns with the open science movement, which aims to make research, data, and scientific software more transparent and accessible. Keeping project files in a GitHub repository also helps adhere to [FAIR principles](https://www.gofair.foundation/fair-principles), which suggest that digital resources should be findable, accessible, interoperable, and reusable.  
+A scientific paper is more reproducible if the data (or instructions to access the data) and code are publicly available, because other researchers can directly inspect and reproduce the analysis. This is much easier than trying to reconstruct an analysis based on the Methods section of a paper. Additionally, this reduces the reliance on the researcher(s) who initially ran the analysis to remember exactly what they did and why. 
+
+While some papers have data and code "available upon request", hosting code (and data if appropriate) on GitHub makes it easier to share these files without requiring additional time and effort from the authors to respond to emails. This aligns with the open science movement, which aims to make research, data, and scientific software more transparent and accessible. Keeping project files in a GitHub repository also helps adhere to [FAIR principles](https://www.gofair.foundation/fair-principles), which suggest that digital resources should be findable, accessible, interoperable, and reusable.  
 ::::
 :::
 
@@ -217,7 +243,9 @@ Send commits from the local version of a repository to the remote version of the
 :::
 
 ```{r, fig.alt="There are two ways to create a new repo. You can create it remotely and clone the repo, which will copy it to a local repo, or you can create it locally and push it, which will copy it to a remote repo.", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3d9461be06f_0_210#slide=id.g3d9461be06f_0_210")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3d9461be06f_0_210#slide=id.g3d9461be06f_0_210"
+)
 ```
 
 []{#decision-point-new-repo}
@@ -241,7 +269,7 @@ We will start with GitHub. If you do not have an account, make one [here](https:
 
 :::{.decision-point .open}
 
-When you choose a GitHub username, consider [advice](https://happygitwithr.com/github-acct) from Jenny Bryan (a data scientist who has thought a lot about version control). She suggests choosing a username that incorporates your real name to make it findable and to use something that you'd be comfortable sharing with professional colleagues. 
+When you choose a GitHub username, consider [advice](https://happygitwithr.com/github-acct) from Jenny Bryan (a data scientist who has thought a lot about version control). She suggests choosing a username that incorporates your real name to make it findable and to use something that you'd be comfortable sharing with professional colleagues. Additionally, Jeff Leek suggests [using a consistent handle across multiple platforms when possible](https://leanpub.com/modernscientist) (such as email and GitHub), and making it unique, personal to you, and short. This will also make it easier for people to find your GitHub account.
 
 :::
 
@@ -270,7 +298,9 @@ Next, do the following:
 - [ ] Click the "Create repository" button.
 
 ```{r, fig.alt="Creating new repository from GitHub", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3e1f8f72664_0_798#slide=id.g3e1f8f72664_0_798")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3e1f8f72664_0_798#slide=id.g3e1f8f72664_0_798"
+)
 ```
 
 []{#decision-point-new-github-repo}
@@ -307,7 +337,7 @@ You may have files in your repository that you don't want to commit, such as lar
 
 <details> <summary> License </summary>
 
-A license is a legal document that states who can use your code. Although it may seem counterintuitive, a license typically makes your code more "open", which means that other people can use it with fewer restrictions. There are two main types of licenses used for most R projects hosted on GitHub: permissive (MIT) and copyleft (GPL). A permissive license means that people can use your code with minimal restrictions. A copyleft license means that any code that incorporates your code must also be open-source. You can read more about licenses for open-source projects [here](https://opensource.guide/legal/), or use [this resource](https://choosealicense.com) to see what license might be most appropriate for your project. 
+A [license]{#license} is a legal document that states who can use your code. Although it may seem counterintuitive, a license typically makes your code more "open", which means that other people can use it with fewer restrictions. There are two main types of licenses used for most R projects hosted on GitHub: permissive (MIT) and copyleft (GPL). A permissive license means that people can use your code with minimal restrictions. A copyleft license means that any code that incorporates your code must also be open-source. You can read more about licenses for open-source projects [here](https://opensource.guide/legal/), or use [this resource](https://choosealicense.com) to see what license might be most appropriate for your project. 
 
 </details>
 
@@ -325,7 +355,9 @@ If you look at your repository, you will see that it has one file: `README.md` (
 - [ ] Click the repository name in the upper left to navigate back to the home page.
 
 ```{r, fig.alt="View of my-first-repository on GitHub", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f94a4bdf40_0_13#slide=id.g3f94a4bdf40_0_13")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f94a4bdf40_0_13#slide=id.g3f94a4bdf40_0_13"
+)
 ```
 
 Let's now look at the commit history for this repository:
@@ -337,14 +369,18 @@ This brings us to a list of commits for this repository. You should see two comm
 - [ ] Click on the title of the newer commit. 
 
 ```{r, fig.alt="List of commits to my-first-repository", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f94a4bdf40_0_68#slide=id.g3f94a4bdf40_0_68")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f94a4bdf40_0_68#slide=id.g3f94a4bdf40_0_68"
+)
 ```
 
 
 This will bring you to information about the commit. Each commit has an alphanumeric hash (set of letters and numbers), which uniquely identifies that commit. In this view, you can see each file that has been changed in your commit, as well as the changes to the files. Here, we can see with the plus signs that you've added a line to the README. This type of visual representation of a commit, in terms of the changes between files, can be helpful when you want to understand the history of a project. 
 
 ```{r, fig.alt="View of a single commit to my-first-repository, including alphanumeric hash, commit message, list of files changed, and view of which lines within files were changed. In this commit, a single line was added to the README.", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.h69c8975ee950326d_0_0#slide=id.h69c8975ee950326d_0_0")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.h69c8975ee950326d_0_0#slide=id.h69c8975ee950326d_0_0"
+)
 ```
 
 <details>
@@ -590,7 +626,9 @@ You've finished setting up GitHub, Git, and GitHub Desktop, great job! Now, we w
 - [ ] Copy the URL listed under "HTTPS". 
 
 ```{r, fig.alt="View of my-first-repository on GitHub, showing how to clone the repo", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f94a4bdf40_0_38#slide=id.g3f94a4bdf40_0_38")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f94a4bdf40_0_38#slide=id.g3f94a4bdf40_0_38"
+)
 ```
 
 ::: {.panel-tabset}
@@ -681,7 +719,9 @@ Now, we will discuss how to track a new file with Git.
 Now, navigate back to GitHub Desktop. Where it previously said "no local changes", it now will show changes to your repository. You should see your new file name `01-calculations.R` with a green plus next to it. 
 
 ```{r, fig.alt="Image of GitHub Desktop with staged but not yet committed files", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f94a4bdf40_0_84#slide=id.g3f94a4bdf40_0_84")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f94a4bdf40_0_84#slide=id.g3f94a4bdf40_0_84"
+)
 ```
 
 <details>
@@ -775,10 +815,12 @@ A few pieces of advice to consider for your commit messages:
 
 - A commit message should be informative. Think of a collaborator (or yourself in a few months) reading the commit message. It should tell the reader why you've made this commit. Did you add a file? Did you fix a bug in the code? Did you remove an outdated data file? Your commit history, when maintained thoughtfully, can provide a record of why you made changes throughout a project. 
 - A commit message should be concise. Avoid adding too many unnecessary details here. The reader can always look at the differences in files for the commit to see exactly what you've done. 
-- In a public repository, the commit message will be visible to anyone and exist as long as the repository does. Make sure that your message is appropriate and you'd be comfortable with colleagues seeing it. 
+- In a public repository, commit messages will be visible to anyone and exist as long as the repository does. Make sure that your messages are appropriate and professional. Your future colleagues or job interviewers may check your commit messages someday!  
 
 ```{r, fig.alt="Examples of good commit messages and bad commit messages", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3f139628ce6_0_174#slide=id.g3f139628ce6_0_174")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3f139628ce6_0_174#slide=id.g3f139628ce6_0_174"
+)
 ```
 
 :::{.think_question}
@@ -834,13 +876,17 @@ If you return to RStudio or Positron and open `README.md`, you will now see the 
 In this section you have made a GitHub account, installed Git and GitHub Desktop, configured Git and GitHub to be connected so they can receive updates from each other, and made your first repository. You've learned how to make changes to the remote on GitHub and transfer them to the local repository on your computer, as well as do the opposite. You've learned how to use the stage → commit → push workflow to send changes from the local Git repository on your computer to the remote GitHub repository, as well as the pull workflow to send changes from the remote GitHub repository to the local Git repository. 
 
 ```{r, fig.alt="Stage-commit-push and pull workflows to sync changes between local and remote repos", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.h3d054029fb398613_0_0#slide=id.h3d054029fb398613_0_0")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.h3d054029fb398613_0_0#slide=id.h3d054029fb398613_0_0"
+)
 ```
 
 In a typical GitHub workflow, you will rarely be making changes online from the [github.com](github.com) website. Instead, you will often be working with one or multiple collaborators on a repository. Once your collaborator makes changes locally, they can push those changes to GitHub, and then you can pull those changes to your local copy of the repository. This process will continue cyclically while you collaboratively work on a project. Note that this is a simplified system where you take turns to make changes, in practice you can work on the project at the same time (using branches, which will be discussed later in the [branches  section](https://www.opencasestudies.org/ocs-bio-version-control/#branches)).
 
 ```{r, fig.alt="Combining the stage-commit-push and pull workflows for collaborative work with GitHub", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3f139628ce6_0_206#slide=id.g3f139628ce6_0_206")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3f139628ce6_0_206#slide=id.g3f139628ce6_0_206"
+)
 ```
 
 ## Create a version controlled repository for your project 
@@ -869,7 +915,7 @@ Now, go to GitHub Desktop and do the following:
 - [ ] In the window that pops up, check that the "Name" field says `infant_gut_analysis` and the "Local path" field has the correct path to this folder on your computer. 
 - [ ] Leave the box "Initialize this repository with a README" unchecked (because a README is already included in the set of files). 
 - [ ] Under "Git Ignore", choose "R" (to give us the default `.gitignore` file for a project that uses R).
-- [ ] Under "License", choose "MIT License". 
+- [ ] Under "License", choose "MIT License" (one of the open-source friendly options, though in practice remember to follow our earlier [guidance on licenses](#license)). 
 - [ ] Click the button "Create Repository". 
 
 Great work, you have successfully turned your folder into a local Git repository! Next, we will need to make a remote repository on GitHub. GitHub Desktop makes this easy for us. 
@@ -1058,31 +1104,41 @@ Here is an example of a workflow, in which a Git user makes a `plotting` branch 
 #### Step 1
 
 ```{r, fig.alt="branch workflow: start with Main branch", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f9c55c112a_0_733#slide=id.g3f9c55c112a_0_733")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f9c55c112a_0_733#slide=id.g3f9c55c112a_0_733"
+)
 ```
 
 #### Step 2
 
 ```{r, fig.alt="branch workflow: add Plotting branch", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f9c55c112a_0_774#slide=id.g3f9c55c112a_0_774")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f9c55c112a_0_774#slide=id.g3f9c55c112a_0_774"
+)
 ```
 
 #### Step 3
 
 ```{r, fig.alt="branch workflow: Commit to Plotting branch", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f9c55c112a_0_796#slide=id.g3f9c55c112a_0_796")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f9c55c112a_0_796#slide=id.g3f9c55c112a_0_796"
+)
 ```
 
 #### Step 4
 
 ```{r, fig.alt="branch workflow: Separately, commit to main branch", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f9c55c112a_0_818#slide=id.g3f9c55c112a_0_818")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f9c55c112a_0_818#slide=id.g3f9c55c112a_0_818"
+)
 ```
 
 #### Step 5
 
 ```{r, fig.alt="branch workflow: merge Plotting back into Main", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f9c55c112a_0_840#slide=id.g3f9c55c112a_0_840")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f9c55c112a_0_840#slide=id.g3f9c55c112a_0_840"
+)
 ```
 
 :::
@@ -1092,7 +1148,9 @@ If there are no lines of code in any files that are directly in conflict, then m
 Here is an example of a file from the branching workflow above that can be merged automatically. The lines with red minus signs are deleted within the particular commit, and the lines with green plus signs are added within the particular commit.  
 
 ```{r, fig.alt="Merging plotting branch into main branch, without merge conflicts", out.width = "100%", echo = FALSE}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f9c55c112a_0_130#slide=id.g3f9c55c112a_0_130")
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.g3f9c55c112a_0_130#slide=id.g3f9c55c112a_0_130"
+)
 ```
 
 Branches are also helpful when working with collaborators. If you are developing a new part of an analysis, you can do it in a separate branch. When you are ready for your collaborator to review your work, you can submit a {{< glossary "pull request" >}}, which is a request to merge your branch with the main branch. Your collaborator can review all of the changes between your `main` branch and the new branch, and either approve the pull request or request edits before merging. You can read more about pull requests in [this section](https://www.opencasestudies.org/ocs-bio-version-control/#pull-requests).
@@ -1124,7 +1182,7 @@ In GitHub Desktop:
 - [ ] Name your new branch `study_comparison`. 
 
 #### Command line 
-
+  
 Open the command line, navigate to the folder that you have unzipped, and enter the following:
 
 :::: {.shell}
@@ -1151,21 +1209,97 @@ Git is a piece of actively maintained software, and will continuously be updated
 Tips
 ::::
 ::::{.inner_block}
-- Commit often. A history will not be helpful if you run an entire analysis locally and then commit everything in a single commit. 
+- Commit often (commits are free and unlimited!). A history will not be helpful if you run an entire analysis locally and then commit everything in a single commit. 
 - If you are working on a repository with multiple contributors, make sure to pull each time you work in order to work on the most up-to-date version of the repository. If you don't, Git will let you know and help you to do so (check out this resource about more complicated [merging when you forgot to pull](https://medium.com/@Spritan/merge-vs-rebase-vs-fast-forward-mastering-git-integration-strategies-3ba8e652d93e)).  
 - Never use version control to track files with passwords or other sensitive information. If you have there are ways to remove these files and change the Git history, but this should be considered a last resort. Instead, add any files with sensitive information to your `.gitignore`.
 
     - If passwords, access tokens, API keys, or other credentials are accidentally committed and pushed to a remote repository on GitHub (either public or private), they should be considered compromised and changed as soon as possible, and all collaborators who work with that repository should be alerted. 
 
 - Use the issues page as a searchable and collaborative to-do list for your repository.
+- You may find yourself including code in your Git repository that you copied from a publicly available source. It is good practice to first commit the code that you are copying, along with a note and link to the original source. You can then modify it in subsequent commits. This lets you track which parts of your final code are from the original source and which parts are your own changes. 
+
+    - When you link to a file on GitHub, the URL will point to the version of the file currently shown in the `main` branch. If you would like to instead link to the exact version of a file that you viewed or copied from, GitHub allows you to create a [permalink](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files), which links to that file at a specific commit. This ensures that the linked content will not change even if the file is modified later.
 
 ::::
 :::
+
+### Examples of GitHub repositories 
 
 There are a lot of great examples of scientists using Git and GitHub to make their work more reproducible, to provide a convenient platform for collaboration, and to create an accessible website for their projects. For inspiration, check out some of these repositories:
 
 - [Bowtie2](https://github.com/BenLangmead/bowtie2): This is a tool for aligning sequence reads. You can see that the README gives an overview of the tool, explains how to get started, and lists related publications. The [issues](https://github.com/BenLangmead/bowtie2/issues) page keeps a running to-do list of feature requests and bug fixes, suggested by a variety of users. 
 - [Tybalt](https://github.com/greenelab/tybalt): This repository includes code and data to train a variational autoencoded on cancer types from The Cancer Genome Atlas. You can see that the README gives an overview of the project, the data, the results, and includes a citation. The [closed issues page](https://github.com/greenelab/tybalt/issues?q=is%3Aissue+state%3Aclosed) shows issues that were opened and then closed after being resolved. 
 - [OpenScPCA-analysis](https://github.com/AlexsLemonade/OpenScPCA-analysis): This is a collaborative project to analyze data from the Single-cell Pediatric Cancer Atlas. You can see a description of the project and the repository contents in the README, and the running to-do list in the [issues page](https://github.com/AlexsLemonade/OpenScPCA-analysis/issues).
+
+### R-specific Git resources
+
+While this case study describes how to use Git locally with GitHub Desktop and the command line, there are additional R-specific Git resources. Both of the R integrated development environments (IDEs) that we recommend in this case study, RStudio and Positron, have built-in Git graphical user interfaces (GUIs). Some people find these GUIs convenient because they can work with Git in the same window in which you code, eliminating the need to switch between windows. The `usethis` R package also includes several functions to assist with Git operations. 
+<details><summary>Read more about these resources:</summary>
+
+::: {.panel-tabset .white}
+
+#### RStudio
+
+RStudio can be set up to include a Git pane (see [setup instructions here](https://docs.posit.co/ide/user/ide/guide/tools/version-control.html#getting-started)). Once this is set-up, when RStudio is open to a project for a Git repository, it will include a Git pane (this is one of the tabs included within the Environment pane). This is a relatively basic Git GUI, focused on the stage/commit/push and pull workflows, visual representations of the repository history and changes within commits, and some basic branch operations. 
+
+- If you click the "Diff" button, you will see a list of any files that have been changed (added, deleted, or modified) locally since the most recent commit. If you click on a file, it will show the lines that have been changed. Like in GitHub Desktop, you can click the checkbox next to a changed file to stage it. To commit, you can add a commit message in the provided box and click "Commit". 
+- There are buttons in the Git panel to push and pull. 
+- The "History" button will pull up the most recent commits, and can be used to see which files and parts of files were changed by each commit. 
+- There is a "New Branch" button that can be used to create a new branch, and a drop-down menu next to the current branch name that can be clicked to switch to another existing branch. 
+
+While these operations cover most of the Git operations that we will use in this case study, the RStudio Git pane is relatively limited when it comes to more advanced troubleshooting. 
+
+```{r, fig.alt="Git pane in RStudio. This includes buttons for Diff, Commit, Pull, Push, History, New Branch, and the current branch with a drop-down menu to see other existing branches. Below this, there is a bar that says Staged, Status, and Path, and four files are included. In this file viewer, the files README.md and 01-load-data.R are modified and files 02-make-plots.R and figures/new-plot.png are created. The changes to README.md and 02-make-plots.R are staged, while the changes to the other files are not.", out.width = "100%", echo = FALSE}
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.h63f0788df9f864b9_0_0#slide=id.h63f0788df9f864b9_0_0"
+)
+```
+
+The image above shows a representation of the Git pane in RStudio. Clicking on the "Diff" or "Commit" buttons open a window that shows the files changed and lines changed within those files in the most recent commit (this is similar to the file changes viewer in GitHub and GitHub Desktop). Clicking on the "History" button opens a window that lists recent commits, and when a commit is clicked on, the files changed and lines changed within those files are shown below. More information about the RStudio Git pane can be found [here](https://docs.posit.co/ide/user/ide/guide/tools/version-control.html).
+
+#### Positron
+
+Positron has a more powerful Git GUI than RStudio, although it can also be more challenging to work with initially. When you open Positron, you will see a source control icon (three nodes and two branches) in the left Activity Bar. Clicking this icon opens the Source Control view in the Primary Side Bar. This view has three main sections:
+
+- The "REPOSITORIES" section lists the current repository (clicking on the three dots next to the repository pulls up a menu with several Git actions, including pushing and pulling).
+
+    - The branch name is listed next to the repository name (you may need to expand the Primary Side Bar to see this). Clicking on the branch name opens a menu with a list of other existing branches that you could switch to. 
+
+- The "CHANGES" section provides a place to make commit messages and a list of files that have been changed locally since the last commit. 
+
+    - Under the subheading "Changes", you can click the document icon next to a file to open it, the back icon to discard changes to the file, or the plus ("+") button to stage the file. When files are staged, they are listed in a new "Staged Changes" subheading.
+    - To commit, you can add a commit message in the provided box and click "Commit".
+
+- The "GRAPH" section lists recent commits. The commits are color-coded by the branch that they belong to. 
+
+    - You can click on the document icon to the right of a commit message to open the changed files from that commit in the Files viewer. 
+
+The drop-down menus, opened by clicking the three dots next to the repository name or next to the "CHANGES" heading, include several more advanced Git operations. Positron also has a visual Merge Editor that can be especially helpful when resolving [merge conflicts](https://code.visualstudio.com/docs/sourcecontrol/merge-conflicts). More information about the Positron Source Control view can be found [here](https://positron.posit.co/git.html).
+
+```{r, fig.alt="Source Control view in Positron. This includes headings Repositories, Changes, and Graph. Repositories includes the name of the current repository and branch, Changes includes a box to enter a commit message and button to commit, with subheadings for Staged Changes and Changes, and Graph lists recent commits with colored circles representing the branchs that the commits belong to. In this example, the files README.md and 01-load-data.R are modified and files 02-make-plots.R and figures/new-plot.png are created. The changes to README.md and 02-make-plots.R are staged, while the changes to the other files are not.", out.width = "100%", echo = FALSE}
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?pli=1&slide=id.h3f16963e210b3f07_0_44#slide=id.h3f16963e210b3f07_0_44"
+)
+```
+
+The image above shows a representation of the Source Control view in Positron.
+
+#### `usethis` package
+
+The [`usethis` R package](https://usethis.r-lib.org/index.html) automates setup and development tasks related to R projects. It includes [several functions to work with Git and GitHub](https://usethis.r-lib.org/reference/index.html#git-and-github), including functions to configure Git and GitHub, to create repositories, and to work with branches and pull requests. 
+
+:::
+
+This table compares these R-specific Git resources to GitHub Desktop and the command line.
+
+Tool    | Installation | Best for | Additional notes   
+---------- |------------- | ---------- | ----------- 
+GitHub Desktop | Install separately | GUI for basic to intermediate Git actions | Intuitive visualizations and prompts, good for beginners 
+Command Line | Included on nearly all computers | Type commands for all Git actions | Requires basic command line skills 
+RStudio Git pane | Included as part of RStudio | GUI for basic Git actions | Helpful for basic actions within RStudio 
+Positron Source Control view | Included as part of Positron | GUI for basic to advanced Git actions | Provides many Git operations within Positron but may be overwhelming for beginners 
+`usethis` R package | Install R package | R package for selected Git workflows | Simplifies some Git workflows but does not support most Git actions
+
+</details>
 
 ***

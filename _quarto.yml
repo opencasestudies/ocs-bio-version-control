@@ -56,10 +56,12 @@ format:
     toc: true
     toc-location: left
     license: "CC BY-NC 4.0"
+    include-after-body:
+      - assets/workflow-activity.html
+      - assets/img-hovertext.html
     include-in-header:
       text: |
         <script src="assets/ai-disclaimer-sync.js"></script>
-    include-after-body: assets/img-hovertext.html
 
 filters:
   - assets/auto-add-ai-disclaimer.lua
