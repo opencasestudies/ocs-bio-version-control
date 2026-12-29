@@ -9,6 +9,7 @@ avataaars
 autoencoded
 automations
 Backhed
+BFG
 Bitbucket
 Bioinformatics
 BioOCS
@@ -28,6 +29,7 @@ CRediT
 css
 css
 csv
+CVs
 custimization
 cwrigh
 Dangit
@@ -60,6 +62,7 @@ https
 hutchdatascience
 hw
 iconpacks
+IDEs
 interoperable
 Jodyn
 jpeg
@@ -67,11 +70,13 @@ july
 Lathouwers
 LFS
 knuth
+Lieber
 lightblue
 lightbox
 lightgreen
 los
 macOS
+magrittr
 md
 metagenomic
 microbiome
@@ -80,8 +85,10 @@ ocs
 OpenScPCA
 Oshane
 OTTR
+ottrpal
 ottrproject
 Parnanen
+permalink
 PersonID
 PII
 Pixabay
@@ -93,6 +100,7 @@ prereq
 px
 quarto
 qmd
+qs
 Rator
 rcode
 rda
@@ -101,7 +109,6 @@ readxl
 Reiter
 replicability
 replicable
-qs
 readr
 rebase
 Rebase
@@ -120,6 +127,8 @@ sessioninfo
 Shao
 stringr
 subdir
+submodules
+Submodules
 tabset
 Teichman
 tidyverse

@@ -58,6 +58,45 @@ There are several advantages to this workflow:
 ::::
 :::
 
+#### Adding to your open pull request 
+
+In this exercise, you will make an additional commit to add to your pull request, and then inspect the pull request on GitHub to see how it has changed. We will use the [`plotly::ggplotly()` function](https://www.rdocumentation.org/packages/plotly/versions/4.12.1/topics/ggplotly) to add interactivity to the sample size by study plot that you made in the data visualization section. 
+
+- [ ] Make sure that you are on the `study_comparison` branch still, or switch back to it if not. 
+- [ ] Install the `plotly` package using the console if you haven't already (if you need a reminder, see [the packages section](https://www.opencasestudies.org/ocs-bio-version-control/#packages-and-setup) for instructions on installing R packages).
+- [ ] Open your `03_visualize_study_cohorts.qmd` file.
+- [ ] Add `plotly` to the packages that you load. 
+- [ ] In the code chunk where you make the sample size barplot, use the `plotly::ggplotly()` function to make this plot interactive.
+
+    - [ ] You will want to check out the help file for `plotly::ggplotly()` to see how to use this function with your ggplot that you have already made.
+    
+<details><summary>Code to include:</summary>
+::: {.rcode}
+```{r save_sample_size_plotly, eval = FALSE}
+# make plot into ggplotly 
+sample_size_plot <- sample_counts %>%
+     mutate(Study = factor(Study, levels = study_order)) %>%
+     ggplot(aes(x = Study, y = total, fill = Category)) +
+     geom_col(position = position_dodge()) +
+     scale_fill_viridis_d(begin = 0.1, end = 0.8) +
+     theme_minimal() +
+     labs(
+          y = "Number of samples",
+          x = "Study",
+          title = "Number of Samples by Study and Category"
+     ) +
+     theme(plot.title = element_text(hjust = 0.5))
+plotly::ggplotly(sample_size_plot)
+```
+:::
+</details>
+    
+- [ ] Save the `ggplotly` output as another plot in your `figures` folder. 
+- [ ] Stage `03_visualize_study_cohorts.qmd` and your new figure, commit, and push changes. 
+- [ ] Open your pull request, and inspect the conversation. Do you see your commit message for this most recent commit? 
+- [ ] Look at the "Files Changed" tab. Do you see your recent changes in these files? 
+- [ ] Edit your pull request summary in the "Conversation" tab (click the three dots at the top of the summary box and click "Edit"), to include a note about your use of `plotly::ggplotly()` to make an interactive plot.
+
 ### Intermediate
 
 #### Going through a project's history 
@@ -147,5 +186,34 @@ How does this pull request from a fork to an upstream repository look different 
 
 - [ ] Click "Create pull request" and inspect your pull request. 
 - [ ] Finally, please close this pull request, as we do not actually want to include these changes in this repository. 
+
+#### Make a personal website with GitHub
+
+In this exercise, you will use GitHub and the [`postcards` R package](https://github.com/seankross/postcards) to make a personal website. This exercise is inspired by [this similar assignment](https://lcolladotor.github.io/jhustatcomputing/projects/project-0/). 
+
+- [ ] Install the `postcards` R package (see [installation instructions here](https://github.com/seankross/postcards#installation)).
+- [ ] Follow [these instructions](https://github.com/seankross/postcards#getting-started) to make a new RStudio project with the `postcards` website template (if you are using Positron, use the `postcards::create_postcard()` function after creating a new folder, as explained in the instructions). Call your new project/directory `your_GitHub_username.github.io`, replacing `your_GitHub_username` with your user name. This is a special repository name that GitHub uses to make a personal website. If you already have a personal website through GitHub with this name, you can name the repository something else. 
+
+    - If you use the project name `your_GitHub_username.github.io`, your website will eventually be rendered under the URL `https://username.github.io/`. 
+    - If you already have a GitHub repository with this name, and you call your project `project_name`, then your website will eventually be rendered under the URL `https://username.github.io/project_name/`.
+    
+- [ ] Update `index.Rmd` with information about you that you would like to include on your (public) website, and replace the stock picture with a picture of you (or a different picture that you would like to include on your website). Replace the file name of the stock picture in `index.Rmd` with the file name of your picture.
+- [ ] Render `index.Rmd` to create your website. In RStudio, click the "Knit" button. In Positron, run `rmarkdown::render("index.Rmd")` in the R console. This will create an `index.html` file containing your website. 
+
+    - [ ] The `index.html` file is what your website will look like. Edit `index.Rmd` and re-render as desired until you are happy with the website contents and formatting.
+    
+- [ ] Follow the instructions [from this section](https://www.opencasestudies.org/ocs-bio-version-control/#create-a-version-controlled-repository-for-your-project) to make the directory that you just created into a Git repository and then create an associated public GitHub repository. 
+- [ ] Navigate to your new repository on GitHub. 
+
+    - [ ] Click "Settings" → "Pages"
+    - [ ] Under the "Build and Deployment" header and "Branch", click the drop-down menu where it currently says "None" and choose `main`. 
+    - [ ] Under the folder drop-down menu, "/(root)" should be selected by default. Select this if not. 
+    - [ ] Click the "Save" button. 
+    
+- [ ] Navigate back to the repository, and wait a few minutes (the website needs some time to deploy). 
+- [ ] Return to "Settings" → "Pages". Once your website has been deployed, click "Visit site" to view your website. 
+- [ ] Make additional changes locally as desired, re-render the `index.html` file, stage, commit, and push your changes, and then check back on the website (after a few minutes) to see your updates! 
+
+For troubleshooting the website deployment, check out the [GitHub Pages documentation](https://docs.github.com/en/pages).
 
 ***

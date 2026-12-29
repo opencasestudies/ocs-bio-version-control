@@ -5,7 +5,7 @@ Before you get started with the analysis for this case study, you will need R, R
 
 Next, we want to describe the R packages that we'll use in this case study, or that are used in other scripts contained in our repository:
 
-```{r, message = FALSE, warning = FALSE, echo = FALSE}
+```{r load_packages, message = FALSE, warning = FALSE, echo = FALSE}
 library(here)
 library(readxl)
 library(dplyr)
@@ -57,9 +57,9 @@ If you want to install all nine `tidyverse` packages at once, you could remove `
 To confirm that these packages have successfully installed, you can check the package installations again. 
 
 ::: {.rcode}
-```{r, eval = FALSE}
-data.frame(packages, installed = 
-             packages %in% rownames(installed.packages()))
+```{r check_installation_success, eval = FALSE}
+data.frame(packages, 
+           installed = packages %in% rownames(installed.packages()))
 ```
 :::
 
